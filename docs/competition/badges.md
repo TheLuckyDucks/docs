@@ -244,7 +244,7 @@ The [Arcade](../arcade/README.md) games, three badges each. They count your **be
 
 ## Raids 📣
 
-From the raid leaderboard. Link and verify your X account to have your engagement credited: see [Player verification](../trust/verification.md) and [the Telegram bot](../help/telegram-bot.md#raids-boost-the-post-together).
+From the raid leaderboard. Link and verify your X account, or link your YouTube channel to a verified Telegram account, to have your engagement credited: see [Player verification](../trust/verification.md) and [the Telegram bot](../help/telegram-bot.md#raids-boost-the-post-together).
 
 | Badge          | Emoji | How to earn              |
 | -------------- | ----- | ------------------------ |
@@ -254,7 +254,7 @@ From the raid leaderboard. Link and verify your X account to have your engagemen
 | Signal Booster | 🎯    | Earn 100 raid points     |
 | Raid Machine   | 🎯    | Earn 500 raid points     |
 
-Raid points come from likes, reposts and replies on The Lucky Ducks raid posts, weighted as [the Telegram bot](../help/telegram-bot.md#earn-points-on-the-raid-leaderboard) page says, and they feed your XP too. A post raided in several groups counts as one raid.
+Raid points come from likes, reposts and replies on The Lucky Ducks raid posts on X, and comments on its raided YouTube videos, weighted as [the Telegram bot](../help/telegram-bot.md#earn-points-on-the-raid-leaderboard) page says, and they feed your XP too. A post raided in several groups counts as one raid.
 
 ## Rare 💎
 

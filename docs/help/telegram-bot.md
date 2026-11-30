@@ -5,7 +5,7 @@ description: Commands, group announcements and raids. What everyone can use, and
 
 # The Lucky Ducks Telegram bot
 
-The bot keeps a group in sync with on chain racing and rewards engagement on X. Join the main group at [t.me/TheLuckyDucks](https://t.me/TheLuckyDucks), or ask the team to set the bot up in your own. [Social networks](social-networks.md) lists every channel.
+The bot keeps a group in sync with on chain racing and rewards engagement on X and YouTube. Join the main group at [t.me/TheLuckyDucks](https://t.me/TheLuckyDucks), or ask the team to set the bot up in your own. [Social networks](social-networks.md) lists every channel.
 
 ## Everyday commands
 
@@ -32,7 +32,7 @@ The bot keeps a group in sync with on chain racing and rewards engagement on X. 
 | `/help`        | The command list                                                                                                                                 |
 
 {% hint style="info" %}
-The bot answers these only in groups the team has set it up in, and each group answers only the commands switched on for it, so a command you use in one group may get no answer in another. A private chat with the bot answers none of them. The "/" menu in a group lists what that group answers.
+The bot answers these only in groups the team has set it up in, and each group answers only the commands switched on for it, so a command you use in one group may get no answer in another. A private chat with the bot answers `/arcade`, each game's command and `/help`, which lists them, plus `/link` and `/unlink` (see [YouTube raids](#youtube-raids-link-your-channel)), and none of the others. The "/" menu in a group lists what that group answers.
 {% endhint %}
 
 ## Race announcements
@@ -81,14 +81,18 @@ The bot posts three times for each period of [the jackpot](../competition/jackpo
 
 ## Raids: boost the post together
 
-A **raid** rallies the group around a post from The Lucky Ducks on X. While one is live the bot keeps a card updated in place:
+A **raid** rallies the group around a post from The Lucky Ducks on X or a video on YouTube, Shorts and live streams included. While one is live the bot keeps a card updated in place:
 
 <figure><img src="../../.gitbook/assets/help/tg-raid-card-banner.png" alt="A live raid card posted by the bot: the X post quoted, who wrote it, the link and the duration, then likes, reposts and replies each against its goal with a bar of green squares, and the Like, Repost, Reply, View on X and Open dApp buttons" width="375"><figcaption><p>One card per raid, updated in place as the counts climb.</p></figcaption></figure>
 
 Each line shows the count against the goal, with a bar under it and a tick once the goal is met. Under the card sit Like, Repost and Reply buttons that open X with the action ready, so you never leave Telegram to find the post. When every goal lands, or the timer runs out, the card flips to a summary with the top raiders on it and the next post in the queue goes live.
 
+**A YouTube raid** sets goals for views, likes and comments, and by default counts what the video gains after the raid starts: a line reads `+12/50`, with the count the video already had beside it, as in `👍 Likes: +1/25 (3 before)`, and the bar measures the gain alone. An X raid counts the post's totals by default. The card always says which: a `+` before the figure means the gain since the raid started. YouTube has no link that likes or comments for you, so a YouTube card carries two buttons: **Watch, like & comment**, which opens the video, and **Subscribe**, for its channel. Comment in your own words.
+
+YouTube's counts trail by a few minutes. A figure the bot could not read shows `?`, and a like count the video's owner hides, or comments that are turned off, show `hidden on YouTube`. A raid never ends early on a figure it could not read: then only its timer ends it.
+
 {% hint style="success" %}
-You need not link anything to help a raid: **everyone's** likes, reposts and replies count toward the group goals.
+You need not link anything to help a raid: **everyone's** likes, reposts, replies, views and comments count toward the group goals.
 {% endhint %}
 
 ### Earn points on the raid leaderboard
@@ -101,11 +105,23 @@ From then on, when a raid ends the bot tallies who engaged:
 - Repost = **3** points
 - Reply = **4** points
 
-Check standings with `/raidboard`. Points feed your global XP and unlock raid badges, listed in [Badges](../competition/badges.md).
+Check standings with `/raidboard`, which ranks X and YouTube raiders together. Points feed your global XP and unlock raid badges, listed in [Badges](../competition/badges.md).
 
 A post raided in several groups counts once for you: each group's board credits you, but your XP and badge progress come from the post, not from each group.
 
 Linking stays optional. Without it you still push the group goals, you just do not appear on the personal board.
+
+### YouTube raids: link your channel
+
+YouTube never says who watched or liked a video, so on a YouTube raid only comments are credited, to raiders whose YouTube channel is linked to their Telegram account:
+
+1. Send `/link` to the bot in a private chat. It answers with a one-time code, good for 30 minutes, and a video to comment on.
+2. From your own YouTube channel, post the code as a comment under that video.
+3. Send `/link` again with the video's link. The bot finds your comment and ties your channel to your Telegram account. Delete the comment once it is linked.
+
+The bot checks at most once every 20 seconds for you. A channel already linked to another Telegram account is refused, links are checked again every 25 days, and `/unlink` removes yours.
+
+Each linked commenter scores **4** points for their first comment on a raided video and **1** for each of the next three, so **7** at most. The video's own channel never scores. The points, XP and raid badges go to the wallet your Telegram account is [verified](../trust/verification.md) to. A channel linked to an account with no verified wallet still shows on the board under the channel's name, but earns no XP or badges.
 
 ## FAQ
 
@@ -121,7 +137,7 @@ No. Anyone can engage with the post. Points and XP need a linked, verified walle
 
 <summary>How is engagement counted?</summary>
 
-The live card reads the post's public counts. Personal points are tallied once, when the raid ends.
+The live card reads the post's or the video's public counts. Personal points are tallied once, when the raid ends.
 
 </details>
 
