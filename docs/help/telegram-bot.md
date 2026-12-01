@@ -103,9 +103,9 @@ A group can also name **raid leaders**, who may set the goals and the duration t
 
 ### Earn points on the raid leaderboard
 
-To have your engagement credited to you, link your X account once, from the Verification tab on the site or as a second link if you verified another way. See [Player verification](../trust/verification.md).
+To have your engagement credited to you, link your X account once: from the Verification tab on the site, as a second link if you verified another way, or by [replying with a code](../trust/verification.md#linking-x-by-replying-with-a-code) from a race that asks for X actions. Either way counts the same, and you rank on the board under your @handle. See [Player verification](../trust/verification.md).
 
-From then on, when a raid ends the bot tallies who engaged:
+From then on, when a raid ends the bot tallies who engaged. A raid scored before you linked is not credited afterwards:
 
 - Like = **2** points
 - Repost = **3** points
