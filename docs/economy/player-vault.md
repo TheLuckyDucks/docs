@@ -93,6 +93,8 @@ The button at the top right shows your wallet's SOL. Open it to see both balance
 
 Press any row to put that balance on the button instead. A vault balance carries a small orange dot on its token icon, the same orange as an action the app signs for you, because that is the money those actions spend. Press the wallet row to go back.
 
+<figure><img src="../../.gitbook/assets/economy/app-balance-menu-banner.png" alt="The top bar balance button open: the wallet's SOL first, then the vault's SOL and tokens, each vault row's icon carrying a small orange dot"><figcaption><p>Press a row to put that balance on the button.</p></figcaption></figure>
+
 The choice is saved with [your preferences](../help/preferences.md), so it holds on every device. It returns to your wallet by itself when the vault no longer holds what you picked, and when you close your account.
 
 {% hint style="info" %}

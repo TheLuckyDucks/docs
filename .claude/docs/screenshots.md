@@ -202,6 +202,7 @@ script.
 - `app-allowed-players-list` (banner): `races/access-and-gating.md`; The invite list with several wallets in it and the counter
 - `app-host-mode-toggle` (banner): `races/hosting-and-cancelling.md`; The host without playing toggle, unavailable on a 1v1
 - `app-withdraw-button` (banner): `races/joining-and-playing.md`, `economy/refunds-and-rent.md`; A race card's red Withdraw button beside Lobby, with the entry coming back and the penalty going out
+- `app-daily-allowance` (banner): `races/daily-races.md`; The player page's allowance line: races left of the day's limit, and when it resets
 - `app-lobby-participants`: `races/joining-and-playing.md`; The race modal part filled: avatars, nicknames, NFT badges
 - `app-delegation-duration-selector` (banner): `races/delegated-play.md`; The duration list open: 1, 7 and 30 days
 - `app-delegation-revoke` (banner): `races/delegated-play.md`, `races/without-the-wallet-app.md`; The Revoke button, shown while a grant is live
@@ -253,6 +254,7 @@ Single files in the same folder, all artwork:
 - `app-team-roster`: `competition/teams.md`; A team page with roster, member cap and seats left
 - `app-join-requests-inbox` (banner): `competition/teams.md`; Pending requests under the roster, ticked, with accept and reject
 - `app-rematch-offer` (banner): `competition/rematches.md`; The claim screen with Offer Rematch beside the claim button
+- `app-rematch-accept` (banner): `competition/rematches.md`; The offer as the other player sees it: the stake to match, the time left, Accept and Decline
 - `app-rematch-chain-indicator` (banner): `competition/rematches.md`; A card with its Rematch #N badge
 - `app-badges-profile`: `competition/badges.md`; A profile badge grid, unlocked lit and locked dimmed
 - `app-badge-tooltip` (banner): `competition/badges.md`; A badge's tooltip on the wallet page: the medal at 64x64, then the name, what it asks for and the group
@@ -278,6 +280,7 @@ Single files in the same folder, all artwork:
 ## arcade/
 
 - `app-arcade-hub`: `arcade/README.md`; The team chat panel flipped to the arcade, scrolled past the activity ticker on a phone: one button per game, in the hub's order: Lucky Fight, Lucky Squad, Lucky Flaps, Lucky Shot, Lucky Dodge
+- `app-arcade-share` (banner): `arcade/README.md`; A result screen with the share disc on the score plate, open on X, Telegram and Copy link
 - `tg-lucky-shot-game`: `arcade/lucky-shot.md`; Lucky Shot mid-round: ducks over the reeds, the round clock, shots left, the hit tally
 - `tg-lucky-shot-board` (banner): `arcade/lucky-shot.md`; The start screen, linked, cropped above the board (other players): your best, XP today against the cap, PLAY
 - `tg-arcade-card` (banner): `arcade/README.md`; The bot's reply to /arcade, drawn by `scripts/tg-posts`: Lucky Fight on its own row, the other games two to a row, Visit The Lucky Ducks under them
@@ -304,6 +307,7 @@ in the product repository.
 ## economy/
 
 - `app-play-balance-panel` (banner): `economy/player-vault.md`; The Play Balance panel: balances, deposit, withdraw
+- `app-balance-menu` (banner): `economy/player-vault.md`; The top bar balance button open: wallet SOL, then the vault's SOL and tokens with the orange dot
 - `app-payout-target-setting` (banner): `economy/player-vault.md`; The payout target control, wallet selected
 - `app-creator-share-preview` (banner): `economy/creator-fee-share.md`; The create form line stating what the race will earn
 - `app-unclaimed-items-banner` (banner): `economy/refunds-and-rent.md`; The top bar strip: trophy, total owed, CLAIM ALL
@@ -337,6 +341,7 @@ still worth having: it is where most readers will actually check a race.
 
 - `app-preferences-panel` (banner): `help/preferences.md`; The preferences panel: its switches and the Save button
 - `tg-raid-card` (banner): `help/telegram-bot.md`; A live raid card, drawn by `scripts/tg-posts`: the quoted post, author, link, duration, the three counts with green bars, the five buttons
+- `tg-link-reply` (banner): `help/telegram-bot.md`; The bot's private reply to /link, drawn by `scripts/tg-posts`: the one-time code, the video, the 30 minutes
 - `tg-race-announcement` (banner): `help/telegram-bot.md`; A real New Race post off the channel's public preview (t.me/s), at a phone's width: picture, figures and buttons
 - `tg-jackpot-draw`: `help/telegram-bot.md`; The Mini App's jackpot view off `/tg/?jackpot` while a jackpot runs: pot, countdown, rules, the pot's SOL, stopped above the standings (other players). Retake during a draw to show the wheel
 - `social-card-telegram.png`: `help/social-networks.md`; Card cover, 16:9, the Telegram group

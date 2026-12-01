@@ -81,6 +81,19 @@ You fund the pool instead of the joiners, which is how giveaways and marketing r
 
 <figure><img src="../../.gitbook/assets/races/app-sponsored-race-toggle-banner.png" alt="The sponsored race toggle on the create form with the prize amount field open"><figcaption><p>You set the prize, and joiners enter for nothing.</p></figcaption></figure>
 
+### X actions to join
+
+A sponsored race with [X announcement](#x-announcement) on can ask its players to engage with the race's post on X before they join. Under the X announcement, pick any of **like**, **repost** and **reply**; pick none and joining asks for nothing. It costs nothing beyond the announcement, and while the platform's X link is switched off the option is not offered at all.
+
+A race that asks for them shows an X chip on its card and on its share image, right after the X announcement's. To join one:
+
+- **Link an X account to your wallet** first, through [verification](../trust/verification.md). Without one, the join is refused and you are told to link X.
+- **Do every action the race asks for** on its post, from that account. The join dialog lists them. Nobody can join before the post is published.
+- **A refused join names what is still missing.** Do it on X and try again: an action can take a moment to register. Use a public account, since a reply or repost from a protected one cannot be seen.
+- **One X account takes one seat in a race.** Another wallet linked to the same account cannot take a second.
+
+The program checks it when you join, not only the site, so a join the platform has not confirmed fails.
+
 ## Join settings (who can join)
 
 The form also decides who may enter: Open, Verified Only, Allowed Players, NFT Holders or Token Holders. Verified Only and Token Holders need no Runner; NFT Holders and Allowed Players always do. See [Race access and gating](access-and-gating.md).

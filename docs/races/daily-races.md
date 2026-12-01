@@ -30,6 +30,8 @@ A Runner raises the cap, and ownership is checked at the moment you play:
 
 The limits: **50 races a day** without a Runner, **500** with one. Verification changes nothing here; the Runner is the only thing that lifts it.
 
+<figure><img src="../../.gitbook/assets/races/app-daily-allowance-banner.png" alt="The day's allowance on the player page: how many races are left of the day's limit, and when it resets"><figcaption><p>Your player page says how many races you have left today, and when the count resets.</p></figcaption></figure>
+
 {% hint style="info" %}
 **There is nothing to switch on.** The app reads your connected wallet when you join or rematch and uses the Runner it finds there, so holding one is the whole of it. Play from a wallet with no Runner in it and the race still goes through, on the standard limit.
 {% endhint %}

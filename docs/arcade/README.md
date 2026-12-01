@@ -63,6 +63,8 @@ Each game has three badges: your best score earns them in Lucky Squad, Lucky Fla
 
 When a run ends, the share button, a round disc on the top right corner of the score plate, posts your score with a link to the game: on a phone it opens your phone's share menu, and otherwise you pick X, Telegram or copying the link. The link shows the game's card in the post, and a phone's share menu attaches the card animated. Whoever opens the link lands in the game.
 
+<figure><img src="../../.gitbook/assets/arcade/app-arcade-share-banner.png" alt="A game's result screen with the round share button on the top right corner of the score plate, open on X, Telegram and Copy link"><figcaption><p>The disc on the score plate shares your run, with the game's card in the post.</p></figcaption></figure>
+
 {% code title="Each game's link" %}
 
 ```

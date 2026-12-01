@@ -85,7 +85,7 @@ A **raid** rallies the group around a post from The Lucky Ducks on X or a video 
 
 <figure><img src="../../.gitbook/assets/help/tg-raid-card-banner.png" alt="A live raid card posted by the bot: the X post quoted, who wrote it, the link and the duration, then likes, reposts and replies each against its goal with a bar of green squares, and the Like, Repost, Reply, View on X and Open dApp buttons" width="375"><figcaption><p>One card per raid, updated in place as the counts climb.</p></figcaption></figure>
 
-Each line shows the count against the goal, with a bar under it and a tick once the goal is met. Under the card sit Like, Repost and Reply buttons that open X with the action ready, so you never leave Telegram to find the post. When every goal lands, or the timer runs out, the card flips to a summary with the top raiders on it and the next post in the queue goes live.
+Each line shows the count against the goal, with a bar under it and a tick once the goal is met. Under the card sit Like, Repost and Reply buttons that open X with the action ready, so you never leave Telegram to find the post. When every goal lands, or the timer runs out, the bot posts a summary with the top raiders, over the same picture as the card, and the next post in the queue goes live.
 
 **A YouTube raid** sets goals for views, likes and comments, and by default counts what the video gains after the raid starts: a line reads `+12/50`, with the count the video already had beside it, as in `👍 Likes: +1/25 (3 before)`, and the bar measures the gain alone. An X raid counts the post's totals by default. The card always says which: a `+` before the figure means the gain since the raid started. YouTube has no link that likes or comments for you, so a YouTube card carries two buttons: **Watch, like & comment**, which opens the video, and **Subscribe**, for its channel. Comment in your own words.
 
@@ -94,6 +94,12 @@ YouTube's counts trail by a few minutes. A figure the bot could not read shows `
 {% hint style="success" %}
 You need not link anything to help a raid: **everyone's** likes, reposts, replies, views and comments count toward the group goals.
 {% endhint %}
+
+### Start a raid
+
+In a group whose team allows it, any member can start a raid: send `/raid` followed by the link to an X post or a YouTube video, and nothing else. The goals and the duration are the group's raid settings, and a link sent with numbers after it is refused. A new raid waits behind the one running, and the bot takes a member's raid only after a short wait since the last one.
+
+A group can also name **raid leaders**, who may set the goals and the duration themselves: `/raid <link> 50 20 10 2h` asks for 50 likes, 20 reposts and 10 replies on an X post (views, likes and comments on a YouTube video) over two hours. A group that allows neither answers `/raid` from its team alone.
 
 ### Earn points on the raid leaderboard
 
@@ -119,9 +125,11 @@ YouTube never says who watched or liked a video, so on a YouTube raid only comme
 2. From your own YouTube channel, post the code as a comment under that video.
 3. Send `/link` again with the video's link. The bot finds your comment and ties your channel to your Telegram account. Delete the comment once it is linked.
 
+<figure><img src="../../.gitbook/assets/help/tg-link-reply-banner.png" alt="The bot's answer to /link in a private chat: the one-time code, the video to comment on, and how long the code works" width="375"><figcaption><p>Post the code as a comment from your own channel, then send /link again.</p></figcaption></figure>
+
 The bot checks at most once every 20 seconds for you. A channel already linked to another Telegram account is refused, links are checked again every 25 days, and `/unlink` removes yours.
 
-Each linked commenter scores **4** points for their first comment on a raided video and **1** for each of the next three, so **7** at most. The video's own channel never scores. The points, XP and raid badges go to the wallet your Telegram account is [verified](../trust/verification.md) to. A channel linked to an account with no verified wallet still shows on the board under the channel's name, but earns no XP or badges.
+Each linked commenter scores **4** points for their first comment on a raided video and **1** for each of the next three, so **7** at most. The video's own channel never scores. The points, XP and raid badges go to the wallet your Telegram account is [verified](../trust/verification.md) to. A channel linked to an account with no verified wallet still shows on the board under the channel's name, but earns no XP or badges. When a raid ends with comments from no linked channel, its summary reminds the group to `/link`.
 
 ## FAQ
 

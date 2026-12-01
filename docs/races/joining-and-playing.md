@@ -48,6 +48,7 @@ Some races ask for more than the entry fee, and the modal spells out whatever ap
 - **Allowlist (invite only).** Only the wallets the creator invited. Off the list, Join stays disabled and the modal says the race is invite only.
 - **NFT Holders.** A minimum number of NFTs from a chosen collection, both shown so you can check at a glance. Your holding is checked when you join. If the collection lives on another chain, the check runs against the external wallet linked to your profile, and the join flow sends you to link one first if you have not.
 - **Token Holders.** A minimum amount of a chosen token, which need not be the race's prize token.
+- **X actions.** On a sponsored race, a like, repost or reply on the race's X post, from an X account linked to your wallet. See [X actions to join](advanced-options.md#x-actions-to-join).
 - **Minimum account age.** A player account at least a certain age. A brand new account created during the join transaction is always too young, and the modal says so rather than failing silently.
 
 [Race access and gating](access-and-gating.md) is the full reference, with the limits each gate carries.

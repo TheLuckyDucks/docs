@@ -59,6 +59,8 @@ The name carries over with a `#N` suffix, so "Duel" becomes "Duel #2", then "Due
 
 Accepting inside the window starts the new race. If the winner made the offer, the loser deposits the match as they accept. There is no separate claim to make. At ×2 nothing is paid out, since the finished race's prize is the winner's stake in the new one. Below ×2 the stake stays in and the rest of the prize is paid to the winner, less fees. It uses one of the accepter's daily races.
 
+<figure><img src="../../.gitbook/assets/competition/app-rematch-accept-banner.png" alt="A rematch offer as the other player sees it: the stake to match, the time left to answer, and Accept and Decline"><figcaption><p>What the offer asks of you, and how long you have to answer.</p></figcaption></figure>
+
 ## Cancelling versus declining
 
 These look alike and are not.
