@@ -111,8 +111,8 @@ Pressing the YouTube tile, or the X tile when X was linked by a code reply, asks
 
 A signed in player can link X without signing in with X, from the X notice in the join dialog of a race that asks for X actions: **Link by reply**, beside **Link X account**, opens the **Link X** dialog.
 
-1. The dialog shows a one-time code, such as `LD-7KQ2MX`, with a copy button and **Reply on X**, which opens a reply to the race's post with the code already written.
-2. Post that reply from the X account you want linked.
+1. The dialog shows a one-time code, such as `LD-7KQ2MX`, with a copy button and **Reply on X**, which opens a reply to the race's post already written: a short line in your language, and the code on the line under it.
+2. Post that reply from the X account you want linked. You may change the words, as long as the code stays in it.
 3. The dialog waits for it, showing how long the code is still valid. The link completes when the reply arrives, whether the dialog is still open or not, and closing it changes nothing.
 
 The code lasts the time the dialog shows; once it lapses, **New code** gives another. If several replies carry the same code, the earliest counts and a later copy links nothing. The reply also counts as that race's reply action.
