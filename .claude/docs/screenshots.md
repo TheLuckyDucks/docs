@@ -330,6 +330,7 @@ still worth having: it is where most readers will actually check a race.
 - `app-verify-entry` (banner): `trust/verifying-a-race.md`; A finished race's Verify fairness panel: the seed and the Verify link
 - `app-verification-tab`: `trust/verification.md`; The verification tab with the enabled providers
 - `app-verified-badge` (banner): `trust/verification.md`; A lobby row with the green verified dot on the avatar
+- `app-linked-accounts` (banner): `trust/verification.md`; The Linked accounts section on the verification tab: the X and YouTube tiles, one linked in green, and the how-to line under them
 - `explorer-program-account`: `trust/verifying-a-race.md`; Upgradeable, upgrade authority, last deployed slot
 - `explorer-race-account-data`: `trust/verifying-a-race.md`; The decoded race account: creator, fee, status, players, winners
 - `explorer-orao-randomness-account`: `trust/verifying-a-race.md`; The randomness account with the ORAO program as its owner
@@ -341,7 +342,7 @@ still worth having: it is where most readers will actually check a race.
 
 - `app-preferences-panel` (banner): `help/preferences.md`; The preferences panel: its switches and the Save button
 - `tg-raid-card` (banner): `help/telegram-bot.md`; A live raid card, drawn by `scripts/tg-posts`: the quoted post, author, link, duration, the three counts with green bars, the five buttons
-- `tg-link-reply` (banner): `help/telegram-bot.md`; The bot's private reply to /link, drawn by `scripts/tg-posts`: the one-time code, the video, the 30 minutes
+- `tg-link-reply` (banner): `help/telegram-bot.md`; The bot's private reply to /ytlink, drawn by `scripts/tg-posts`: the one-time code, the video, the 30 minutes
 - `tg-race-announcement` (banner): `help/telegram-bot.md`; A real New Race post off the channel's public preview (t.me/s), at a phone's width: picture, figures and buttons
 - `tg-jackpot-draw`: `help/telegram-bot.md`; The Mini App's jackpot view off `/tg/?jackpot` while a jackpot runs: pot, countdown, rules, the pot's SOL, stopped above the standings (other players). Retake during a draw to show the wheel
 - `social-card-telegram.png`: `help/social-networks.md`; Card cover, 16:9, the Telegram group

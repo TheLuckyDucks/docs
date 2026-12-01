@@ -99,6 +99,26 @@ You can verify with several providers at once, and the platform shows whichever 
 **One social account belongs to one wallet.** A wallet can carry several providers, but a given X, Telegram or Facebook account links to exactly one wallet, and trying it on a second is refused. That is what stops one person fielding several verified players in a Verified Only race.
 {% endhint %}
 
+## Linked accounts
+
+Under the sign-in buttons on the verification tab, **Linked accounts** shows the two accounts the platform credits you through: **X**, for [races that ask for X actions](../races/advanced-options.md#x-actions-to-join) and for raids, and **YouTube**, for [YouTube raids](../help/telegram-bot.md#youtube-raids-link-your-channel). A linked one shows green with your @handle or channel name, a missing one grey, and the line under them says how to link it: X by signing in with X above, or by replying with a code from a race that asks for X actions; YouTube with `/ytlink` to the Telegram bot, from your verified Telegram account.
+
+<figure><img src="../../.gitbook/assets/trust/app-linked-accounts-banner.png" alt="The Linked accounts section on the verification tab: an X tile in green with the player's handle beside a grey YouTube tile, and the line saying how to link YouTube"><figcaption><p>Green is linked; the line under the tiles says how to link the rest.</p></figcaption></figure>
+
+Pressing the YouTube tile, or the X tile when X was linked by a code reply, asks you to confirm and removes the link. Without X, races that ask for X actions refuse you until you link one again; without YouTube, your raid comments stop counting until you link a channel again. An X account linked by signing in with X shows here but cannot be removed from this section.
+
+### Linking X by replying with a code
+
+A signed in player can link X without signing in with X, from the X notice in the join dialog of a race that asks for X actions: **Link by reply**.
+
+1. The dialog shows a one-time code, such as `LD-7KQ2MX`, with a copy button and **Reply on X**, which opens a reply to the race's post with the code already written.
+2. Post that reply from the X account you want linked.
+3. The dialog waits for it, showing the time left. The link completes when the reply arrives, whether the dialog is still open or not, and closing it changes nothing.
+
+The code lasts the time the dialog shows; once it lapses, **New code** gives another. If several replies carry the same code, the earliest counts and a later copy links nothing. The reply also counts as that race's reply action.
+
+A code is not offered to a wallet that already has an X account, and the link is refused when that X account belongs to another wallet or when you ask for too many codes in an hour. Replies from a protected X account never arrive, so a protected account links only by signing in with X. An X account linked by a reply counts for races and raids alike, but does not sign you in: only a link made by signing in with X does that.
+
 ## What verification does not do
 
 - It does not change your race history.

@@ -32,7 +32,7 @@ The bot keeps a group in sync with on chain racing and rewards engagement on X a
 | `/help`        | The command list                                                                                                                                 |
 
 {% hint style="info" %}
-The bot answers these only in groups the team has set it up in, and each group answers only the commands switched on for it, so a command you use in one group may get no answer in another. A private chat with the bot answers `/arcade`, each game's command and `/help`, which lists them, plus `/link` and `/unlink` (see [YouTube raids](#youtube-raids-link-your-channel)), and none of the others. The "/" menu in a group lists what that group answers.
+The bot answers these only in groups the team has set it up in, and each group answers only the commands switched on for it, so a command you use in one group may get no answer in another. A private chat with the bot answers `/arcade`, each game's command and `/help`, which lists them, plus `/ytlink` and `/unlink` (see [YouTube raids](#youtube-raids-link-your-channel)), and none of the others. The "/" menu in a group lists what that group answers.
 {% endhint %}
 
 ## Race announcements
@@ -121,15 +121,15 @@ Linking stays optional. Without it you still push the group goals, you just do n
 
 YouTube never says who watched or liked a video, so on a YouTube raid only comments are credited, to raiders whose YouTube channel is linked to their Telegram account:
 
-1. Send `/link` to the bot in a private chat. It answers with a one-time code, good for 30 minutes, and a video to comment on.
+1. Send `/ytlink` to the bot in a private chat. It answers with a one-time code, good for 30 minutes, and a video to comment on.
 2. From your own YouTube channel, post the code as a comment under that video.
-3. Send `/link` again with the video's link. The bot finds your comment and ties your channel to your Telegram account. Delete the comment once it is linked.
+3. Send `/ytlink` again with the video's link. The bot finds your comment and ties your channel to your Telegram account. Delete the comment once it is linked.
 
-<figure><img src="../../.gitbook/assets/help/tg-link-reply-banner.png" alt="The bot's answer to /link in a private chat: the one-time code, the video to comment on, and how long the code works" width="375"><figcaption><p>Post the code as a comment from your own channel, then send /link again.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/help/tg-link-reply-banner.png" alt="The bot's answer to /ytlink in a private chat: the one-time code, the video to comment on, and how long the code works" width="375"><figcaption><p>Post the code as a comment from your own channel, then send /ytlink again.</p></figcaption></figure>
 
-The bot checks at most once every 20 seconds for you. A channel already linked to another Telegram account is refused, links are checked again every 25 days, and `/unlink` removes yours.
+The bot checks at most once every 20 seconds for you. A channel already linked to another Telegram account is refused, links are checked again every 25 days, and `/unlink` removes yours, as does pressing the YouTube tile under [Linked accounts](../trust/verification.md#linked-accounts) on the site.
 
-Each linked commenter scores **4** points for their first comment on a raided video and **1** for each of the next three, so **7** at most. The video's own channel never scores. The points, XP and raid badges go to the wallet your Telegram account is [verified](../trust/verification.md) to. A channel linked to an account with no verified wallet still shows on the board under the channel's name, but earns no XP or badges. When a raid ends with comments from no linked channel, its summary reminds the group to `/link`.
+Each linked commenter scores **4** points for their first comment on a raided video and **1** for each of the next three, so **7** at most. The video's own channel never scores. The points, XP and raid badges go to the wallet your Telegram account is [verified](../trust/verification.md) to. A channel linked to an account with no verified wallet still shows on the board under the channel's name, but earns no XP or badges. When a raid ends with comments from no linked channel, its summary reminds the group to `/ytlink`.
 
 ## FAQ
 
