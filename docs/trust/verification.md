@@ -109,15 +109,15 @@ Pressing the YouTube tile, or the X tile when X was linked by a code reply, asks
 
 ### Linking X by replying with a code
 
-A signed in player can link X without signing in with X, from the X notice in the join dialog of a race that asks for X actions: **Link by reply**, beside **Link X account**, opens the **Link X** dialog.
+A signed in player can link X without signing in with X, from a race that asks for X actions: pressing **Join** with no X account linked opens the **Link X** window, and the race's **X engagement required** box offers the same.
 
-1. The dialog shows a one-time code, such as `LD-7KQ2MX`, with a copy button and **Reply on X**, which opens a reply to the race's post already written: a short line in your language, and the code on the line under it.
+1. The window shows your own code, such as `LD-7KQ2MX`, and **Reply on X**, which opens a reply to the race's post already written: a short line in your language, and the code on the line under it.
 2. Post that reply from the X account you want linked. You may change the words, as long as the code stays in it.
-3. The dialog waits for it, showing how long the code is still valid. The link completes when the reply arrives, whether the dialog is still open or not, and closing it changes nothing.
+3. The account is linked to your wallet as soon as the reply arrives. You can close the window once it is posted: the link completes either way.
 
-The code lasts the time the dialog shows; once it lapses, **New code** gives another. If several replies carry the same code, the earliest counts and a later copy links nothing. The reply also counts as that race's reply action.
+Under an "or" line, **Link X account** offers the other way, signing in with X. The code renews by itself after a while, with no countdown to watch. If several replies carry the same code, the earliest counts and a later copy links nothing. The reply also counts as that race's reply action.
 
-A code is not offered to a wallet that already has an X account, and the link is refused when that X account belongs to another wallet or when you ask for too many codes in an hour. Replies from a protected X account never arrive, so a protected account links only by signing in with X. An X account linked by a reply counts for races and raids alike, but does not sign you in: only a link made by signing in with X does that.
+A code is not offered to a wallet that already has an X account, and the link is refused when that X account belongs to another wallet or when you ask for too many codes in an hour. When no code can be given, a notification says why and the window offers **New code** to try again. Replies from a protected X account never arrive, so a protected account links only by signing in with X. An X account linked by a reply counts for races and raids alike, but does not sign you in: only a link made by signing in with X does that.
 
 ## What verification does not do
 

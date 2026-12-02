@@ -85,12 +85,15 @@ You fund the pool instead of the joiners, which is how giveaways and marketing r
 
 A sponsored race with [X announcement](#x-announcement) on can ask its players to engage with the race's post on X before they join. Under the X announcement, pick any of **like**, **repost** and **reply**; pick none and joining asks for nothing. It costs nothing beyond the announcement, and while the platform's X link is switched off the option is not offered at all.
 
-A race that asks for them shows an X chip on its card and on its share image, right after the X announcement's. To join one:
+A race that asks for them shows an X chip on its card and on its share image, right after the X announcement's. In the race details and the join dialog, an **X engagement required** box lists the actions asked for, above **Announced on X**, each as a chip: green once it is seen on your account, red while it is missing. Once the race no longer takes joins, the box only lists what was asked.
 
-- **Link an X account to your wallet** first, by signing in with X through [verification](../trust/verification.md), or with **Link by reply** in the join dialog's X notice, which links the account you reply to the race's post from (see [Linking X by replying with a code](../trust/verification.md#linking-x-by-replying-with-a-code)). Without one, the join is refused and you are told to link X.
-- **Do every action the race asks for** on its post, from that account. The join dialog lists them, and the X button at its top opens the post. Nobody can join before the post is published.
-- **A refused join names what is still missing.** Do it on X and try again: an action can take a moment to register. Use a public account, since a reply or repost from a protected one cannot be seen.
-- **One X account takes one seat in a race.** Another wallet linked to the same account cannot take a second.
+**Join** stays available, and pressing it checks your X engagement there and then:
+
+- **No X account linked to your wallet**: Join opens the **Link X** window. **Reply on X** opens a reply to the race's post already written with your code, and the account that posts it is linked to your wallet as soon as the reply arrives. Under it, **Link X account** links one by signing in with X instead. The same choices show in the box itself. See [Linking X by replying with a code](../trust/verification.md#linking-x-by-replying-with-a-code).
+- **An action still missing**: the window lists what is left to do, with a button that opens the race's post. Do it on X and press Join again. X can take a minute or two to report a like, repost or reply, and if the next check has to wait, the window says how long.
+- **On a race that asks for a reply**, the reply that links your account counts as the reply too, so one post does both.
+
+Nobody can join before the post is published. Use a public account, since a reply or repost from a protected one cannot be seen. **One X account takes one seat in a race**: another wallet linked to the same account cannot take a second.
 
 The program checks it when you join, not only the site, so a join the platform has not confirmed fails.
 

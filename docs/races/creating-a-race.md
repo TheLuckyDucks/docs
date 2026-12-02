@@ -33,7 +33,7 @@ What each player pays to join, in SOL or any [supported SPL token](../economy/sp
 
 The platform fee rate depends on it: a smaller entry fee pays a higher rate. [Fees and prizes](../economy/fees-and-prizes.md#platform-fee-tiers) has the tier table.
 
-The amount field shows one **Fee** figure: the platform fee rate for the amount you typed, plus the jackpot fee rate while the race [feeds the jackpot](#feeding-the-jackpot). Hover it, or tap it on a phone, to see the two parts.
+The amount field shows one **Fee** figure: the platform fee rate for the amount you typed, plus the jackpot fee rate while the race [feeds the jackpot](#feeding-the-jackpot). Hover it, or tap it on a phone, to see the two parts. Above the field's right edge sits what the amount you typed is worth in dollars, at today's price for the currency you picked; a sponsored race's prize pool field shows the same. It is hidden while [Show USD conversion](../help/preferences.md#the-dollar-figures) is off.
 
 <figure><img src="../../.gitbook/assets/races/app-entry-fee-field-banner.png" alt="The entry fee field on the create form with the currency picker beside it"><figcaption><p>The minimum is 0.01 SOL, and the picker sets what everyone pays in.</p></figcaption></figure>
 
