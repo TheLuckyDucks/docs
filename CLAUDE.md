@@ -192,6 +192,8 @@ and every other mention points there. Each line: rule: loads; answers.
   to phrase one an operator can change
 - `instruction-files.md`: with this file or one under `.claude/`; how rules
   and reference files are written
+- `naming.md`: with a script; code names and mappers are English, the text a
+  person reads keeps its language
 
 Nothing loads `.claude/docs/` or `IMPORTING.md`: open one when the task needs
 it. Each line: file: open it when.
