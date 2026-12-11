@@ -25,10 +25,8 @@ Pushing this repository publishes the site, and the sync is two-way: a commit
 pushed to this branch is pulled into the live space, and an edit in the GitBook
 web editor is committed here by GitBook itself (`GITBOOK-<n>: No subject`).
 
-- **A session never commits and never pushes.** It leaves the working tree,
-  runs the check and says what it changed; the owner reviews and runs git. A
-  push cannot be reviewed afterwards: it puts every page in the tree in front
-  of players at once, a page for behaviour mainnet lacks yet included.
+- **A session never commits and never pushes**: the owner reviews and runs
+  git (`.claude/rules/git.md`).
 - **The site describes mainnet only**: nothing about devnet, beta or test
   builds, and no "coming soon". A page for behaviour not on mainnet yet is
   written with the change and held until the deploy, since a player reading
