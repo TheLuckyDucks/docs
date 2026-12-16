@@ -25,6 +25,17 @@ Telegram-verified players can opt into having their `@handle` tagged in race-win
 | YouTube  | Recaps, tutorials, feature deep-dives                    |
 | TikTok   | Short highlight clips                                    |
 
+## Telegram sticker packs
+
+Two official sticker packs are on Telegram, free for anyone to add:
+
+- [The Lucky Ducks Stickers](https://t.me/addstickers/TheLuckyDucksStickers)
+- [The Lucky Ducks Video Stickers](https://t.me/addstickers/TheLuckyDucksVideoStickers), animated
+
+They feature the collection's ducks (the marketplace ducks, their race art, the [Lucky Fight](../arcade/lucky-fight.md) and [Lucky Squad](../arcade/lucky-squad.md) fighters) and the [race tracks](../nfts/tracks.md), with captions for everyday chat: GM, hello, good luck, let's race, jackpot, HODL, WAGMI, GG, rekt, good night and more. In the video pack, ducks race through the default track at sunrise, by day, at sunset and at night, and through the lava, snowy, Christmas, desert and warp tracks.
+
+To add one, open its link in Telegram and tap **Add Stickers**. The pack then shows in your sticker panel, and Telegram suggests a sticker when you type its emoji: ☕ for GM, 💰 for jackpot, 🏁 for let's race.
+
 {% hint style="info" %}
 Something here wrong or out of date? Tell us on Telegram or open a thread on X. The platform moves fast and we patch the docs as we go.
 {% endhint %}
