@@ -17,7 +17,7 @@ Not to be confused with a race vault, which holds one race's entry fees and clos
 
 Inside your player account, the same on chain account holding your race history and profile, so if you have raced you already have one. Depositing creates nothing new and costs no extra rent.
 
-The balance is not a number recorded somewhere: it is the actual SOL in your account, above the small deposit Solana requires to keep any account open. That deposit sits apart and never counts as balance, which is why you can withdraw everything and never meet a minimum you cannot spend.
+The balance is not a number recorded somewhere: it is the actual SOL in your account, above the small deposit Solana requires to keep any account open. That deposit sits apart and never counts as balance, which is why you can withdraw everything and never meet a minimum you cannot spend. If your account was opened when Solana's rent rate was higher, the rent it no longer needs is already in your balance: see [Your player account rent](refunds-and-rent.md#your-player-account-rent).
 
 ## Topping up
 

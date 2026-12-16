@@ -91,12 +91,12 @@ Verification is one-way. There is no unverify: nothing on the platform, and no i
 
 ## Multiple providers per wallet
 
-You can verify with several providers at once, and the platform shows whichever identity you make primary. Future events may reward being verified across several, but the flag itself is binary.
+You can verify with several providers at once, and the platform shows whichever identity you make primary. The verified banner on the Player page always names the account that verified your wallet, however many you link after it. Future events may reward being verified across several, but the flag itself is binary.
 
 **Any linked account signs you in, and none of them is the primary for that.** Verify with X, link Google later, and either will do. That is the practical reason to link a second: lose access to the first and the second is still a way back into your wallet without your wallet app. Only the first link costs an on-chain transaction.
 
 {% hint style="warning" %}
-**One social account belongs to one wallet.** A wallet can carry several providers, but a given X, Telegram or Facebook account links to exactly one wallet, and trying it on a second is refused. That is what stops one person fielding several verified players in a Verified Only race.
+**One social account belongs to one wallet.** A wallet can carry several providers, but a given X, Telegram or Facebook account links to exactly one wallet at a time, and trying it on a second is refused while it is linked to the first. See [Removing a linked account](#removing-a-linked-account). That is what stops one person fielding several verified players in a Verified Only race.
 {% endhint %}
 
 ## Linked accounts
@@ -105,7 +105,7 @@ Under the sign-in buttons on the verification tab, **Linked accounts** shows the
 
 <figure><img src="../../.gitbook/assets/trust/app-linked-accounts-banner.png" alt="The Linked accounts section on the verification tab: an X tile in green with the player's handle beside a grey YouTube tile, and the line saying how to link YouTube"><figcaption><p>Green is linked; the line under the tiles says how to link the rest.</p></figcaption></figure>
 
-Pressing the YouTube tile, or the X tile when X was linked by a code reply, asks you to confirm and removes the link. Without X, races that ask for X actions refuse you until you link one again; without YouTube, your raid comments stop counting until you link a channel again. An X account linked by signing in with X shows here but cannot be removed from this section.
+Pressing a green tile here asks you to confirm and removes the link, as on the sign-in tiles above. See [Removing a linked account](#removing-a-linked-account).
 
 ### Linking X by replying with a code
 
@@ -118,6 +118,14 @@ A signed in player can link X without signing in with X, from a race that asks f
 Under an "or" line, **Link X account** offers the other way, signing in with X. The code renews by itself after a while, with no countdown to watch. If several replies carry the same code, the earliest counts and a later copy links nothing. The reply also counts as that race's reply action.
 
 A code is not offered to a wallet that already has an X account, and the link is refused when that X account belongs to another wallet or when you ask for too many codes in an hour. When no code can be given, a notification says why and the window offers **New code** to try again. Replies from a protected X account never arrive, so a protected account links only by signing in with X. An X account linked by a reply counts for races and raids alike, but does not sign you in: only a link made by signing in with X does that.
+
+### Removing a linked account
+
+An account you linked once your wallet was already verified is yours to remove: press its green tile on the verification tab, then confirm. That covers the sign-in tiles (GitHub, Discord, Google, Facebook, LinkedIn, Reddit and X) and the **Linked accounts** tiles, X however you linked it and YouTube.
+
+The account that verified your wallet is the exception. Its tile stays as it is, and pressing it tells you "This account verified your wallet, so only the team can remove it." If the team does remove it, your wallet stays verified, and that account can never verify or link another wallet.
+
+A removed account can be linked again later, to the same wallet or another. Until you link one again, races that ask for X actions refuse you without X, and your raid comments stop counting without YouTube.
 
 ## What verification does not do
 

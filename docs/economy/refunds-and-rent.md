@@ -88,17 +88,19 @@ Whoever sends it pays the rent on the accounts it opens: your wallet when you si
 
 ## Race account rent
 
-Creating a race allocates a Solana account, and the creator pays its rent up front. The account is sized for a full lobby, so the rent tracks the seats: at today's rate roughly 0.0057 SOL for a 1v1, 0.0078 SOL at 5 seats and 0.018 SOL at 20. When the race finalizes or is cancelled, the contract closes the account and returns all of it to the creator.
+Creating a race allocates a Solana account, and the creator pays its rent up front. The account is sized for a full lobby, so the rent tracks the seats: no more than about 0.003 SOL for a 1v1, 0.004 SOL at 5 seats and 0.01 SOL at 20, and less as Solana lowers its rate. When the race finalizes or is cancelled, the contract closes the account and returns all of it to the creator.
 
-Solana sets the rent rate, not The Lucky Ducks, and the rate can change, so treat every rent figure on these pages as approximate. The app reads the live rate and shows the exact amount before you sign.
+Solana sets the rent rate, not The Lucky Ducks, and it has been coming down in stages, so read every rent figure on these pages as an upper bound. The app reads the live rate and shows the exact amount before you sign.
 
 Net cost of creating a race, then: oracle fee, archival fee and any opt in costs. The rent is a deposit, not a charge.
 
 ## Your player account rent
 
-Your first create or join allocates a small per-wallet account holding your race history, profile and [player vault](player-vault.md) balance. Rent is about 0.0017 SOL, added to that first transaction rather than asked for separately, and the modal that explains it shows the exact figure.
+Your first create or join allocates a small per-wallet account holding your race history, profile and [player vault](player-vault.md) balance. Rent is under 0.001 SOL, added to that first transaction rather than asked for separately, and the modal that explains it shows the exact figure.
 
 That rent is what Solana requires to keep an account open. It sits apart from your vault balance and is never spendable, which is why your balance is always withdrawable in full.
+
+An account opened when the rate was higher held more rent than it needs now. The difference, about 0.0015 SOL for the oldest accounts, shows in your Play Balance, and you can spend it or withdraw it like any other balance.
 
 It is refundable too. The close button on the Player page returns everything in one transaction: your SOL, every token balance and the rent. Your race history resets, and the account comes back on your next race, so the rent is only held while you are using the platform.
 

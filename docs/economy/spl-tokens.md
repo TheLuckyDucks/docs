@@ -32,7 +32,7 @@ Where a token charges a transfer fee of its own, the platform reads that fee and
 Mechanically identical to a SOL race, with three differences:
 
 - The entry fee is set and shown in the token itself, so a 1 USDC race costs 1 USDC.
-- Each player needs a token account for that SPL token, which is a small account Solana uses to hold one token for one wallet. Without one, joining creates it for you and you pay a one-time deposit, about 0.0015 SOL at today's rent rate, which comes back when you close it.
+- Each player needs a token account for that SPL token, which is a small account Solana uses to hold one token for one wallet. Without one, joining creates it for you and you pay a small one-time rent deposit, which comes back when you close it.
 - The race vault holds the token itself, and payouts move it from there to each winner's token account.
 
 {% hint style="warning" %}

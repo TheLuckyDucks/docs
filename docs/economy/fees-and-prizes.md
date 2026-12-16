@@ -85,7 +85,7 @@ Worked example: a 1 SOL pool with a 7.5% platform fee and a 5% jackpot fee. The 
 
 A refund, a cancelled race and a tournament prize pay no jackpot fee.
 
-On a token race, the first claim that brings a token into the current jackpot opens the jackpot's account for that token and adds the token to its list. That costs about 0.0017 SOL at today's rent rate, paid by whoever sends the claim, and it is not returned. Every later claim in that token pays nothing for it until the next jackpot.
+On a token race, the first claim that brings a token into the current jackpot opens the jackpot's account for that token and adds the token to its list. That costs a small amount of rent, under 0.001 SOL, paid by whoever sends the claim, and it is not returned. Every later claim in that token pays nothing for it until the next jackpot.
 
 Creator Fee Share is a share of the platform fee alone, so the jackpot fee never changes what a creator earns.
 
