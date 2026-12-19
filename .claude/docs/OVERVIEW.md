@@ -77,6 +77,7 @@ it owns.
 - `help/preferences.md`: Language, dollar figures, race sound, seasonal theme
 - `help/telegram-bot.md`: The Telegram bot and raids
 - `help/social-networks.md`: Where to reach the team
+- `help/privacy-policy.md`: What is collected, why, who receives it and how to have it deleted. The one page that carries a date, set to the day a change to it is published
 
 ## Which page is the home of a fact
 

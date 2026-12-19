@@ -70,3 +70,4 @@
 - [Your preferences](help/preferences.md)
 - [The Lucky Ducks Telegram bot](help/telegram-bot.md)
 - [Social networks](help/social-networks.md)
+- [Privacy policy](help/privacy-policy.md)

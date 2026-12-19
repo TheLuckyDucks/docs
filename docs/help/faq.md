@@ -127,7 +127,7 @@ Read the address bar: the site is **theluckyducks.com**. Nobody here will ever a
 
 ### What does the platform know about me?
 
-Your wallet address, the races it played, and whatever you choose to add: a nickname, an avatar, a linked social account, which is kept as a yes beside your wallet rather than as anything from the account itself. There are no passwords and no email addresses. Your race history sits on a public chain in any case, readable by anyone, whether or not a page here shows it. See [Verification](../trust/verification.md).
+Your wallet address, the races it played, and whatever you choose to add: a nickname, an avatar, the accounts you link. Linking one hands over no password and no email address. Your race history sits on a public chain in any case, readable by anyone, whether or not a page here shows it. The [Privacy policy](privacy-policy.md) has the full list.
 
 ## Trust, and how it works underneath
 

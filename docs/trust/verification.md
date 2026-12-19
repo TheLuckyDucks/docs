@@ -83,7 +83,7 @@ It is off by default, and you toggle it from the Player page once Telegram-verif
 
 ## Privacy
 
-The platform stores only what it needs: a stable identifier from the provider, your display name and your avatar image. It never receives your email, phone number or any other personal data, and the permission you give covers only what confirms you control the account.
+The platform stores only what it needs: a stable identifier from the provider, your display name and your avatar image. It never receives your email, phone number or any other personal data, and the permission you give covers only what confirms you control the account. The [Privacy policy](../help/privacy-policy.md) covers everything else the platform keeps.
 
 {% hint style="danger" %}
 Verification is one-way. There is no unverify: nothing on the platform, and no instruction in the program, sets the flag back. Link an account deliberately rather than to try it out.
