@@ -46,7 +46,7 @@ Some information cannot be made private or deleted, by us or by anyone else.
 
 Please do not post anything in a race chat that you would not want to stay public.
 
-Your nickname and results can also appear in our posts on Telegram and X.
+Your nickname and results can also appear in our posts on Telegram and X. If you link X or YouTube, your X username or your channel name can appear on the raid leaderboards in our Telegram groups. Our announcements show your Telegram username only if you turn that on in your settings. Game posts in a Telegram group can also show it, when you challenge or invite other players or when someone names you.
 
 ## Who else receives it
 

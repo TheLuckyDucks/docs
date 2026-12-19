@@ -123,7 +123,7 @@ A code is not offered to a wallet that already has an X account, and the link is
 
 An account you linked once your wallet was already verified is yours to remove: press its green tile on the verification tab, then confirm. That covers the sign-in tiles (GitHub, Discord, Google, Facebook, LinkedIn, Reddit and X) and the **Linked accounts** tiles, X however you linked it and YouTube.
 
-The account that verified your wallet is the exception. Its tile stays as it is, and pressing it tells you "This account verified your wallet, so only the team can remove it." If the team does remove it, your wallet stays verified, and that account can never verify or link another wallet.
+The account that verified your wallet is the exception. Its tile stays as it is, and pressing it tells you "This account verified your wallet. To remove it, contact the team or close your player account." If the team does remove it, your wallet stays verified, and that account can never verify or link another wallet.
 
 You can still take it off yourself by [closing your player account](../economy/refunds-and-rent.md#your-player-account-rent). That removes the verification and every social account linked to your wallet, the one that verified it included. A linked YouTube channel or EVM wallet stays, so remove those first if you want them gone too.
 
