@@ -37,7 +37,7 @@ The Lucky Ducks then signs your in-game actions for a period you choose, funded 
 {% endstep %}
 {% endstepper %}
 
-After that, opening the app means picking your linked account, and playing means one tap per action.
+After that, signing in means pressing **Connect Wallet** in the top bar and picking your linked account, and playing means one tap per action.
 
 {% columns %}
 {% column width="70%" %}

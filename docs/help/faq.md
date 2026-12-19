@@ -27,6 +27,10 @@ The entry fee, a small network fee on what you sign, and on your very first race
 
 Buy it on any exchange that sells SOL and send it to your wallet's address, or use the buy button some wallets carry. Nothing here sells it to you. You need a little even for a token race, because Solana takes its network fee in SOL whatever the race is played for. See [SPL token races](../economy/spl-tokens.md).
 
+### Can I look around without a wallet?
+
+Yes. The site opens on the races, and the public pages need no wallet and no account. Playing does, and so does opening your own profile. [Your first race](../introduction/getting-started.md#3-connect) shows how to connect.
+
 ### Can I play on my phone?
 
 Yes, and it is built for it. Link a social account and turn on [playing without signing every action](../races/delegated-play.md) and a whole session never opens your wallet app: one tap per join, claim or rematch. [Playing without your wallet app](../races/without-the-wallet-app.md) is the order to set it up in.

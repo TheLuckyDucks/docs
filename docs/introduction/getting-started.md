@@ -17,7 +17,7 @@ You need SOL for the entry fee itself, plus a small network fee on each transact
 
 ## 3. Connect
 
-Go to `theluckyducks.com/app/`, click Connect Wallet and approve. The first connection is a signed message rather than a transaction, so it costs nothing.
+Go to `theluckyducks.com/app/`. It opens on the races, and you can look around without a wallet or an account. To play, press **Connect Wallet** in the top bar, pick your wallet and approve. The first connection is a signed message rather than a transaction, so it costs nothing.
 
 <figure><img src="../../.gitbook/assets/introduction/app-connect-wallet-banner.png" alt="The connect wallet dialog listing Phantom, Solflare and Backpack"><figcaption><p>A signature, not a transaction, so it costs nothing.</p></figcaption></figure>
 

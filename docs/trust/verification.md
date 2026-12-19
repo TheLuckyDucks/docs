@@ -63,7 +63,7 @@ It happens once, off chain: you authorise the provider, the platform confirms it
 
 ## Signing in with a linked account
 
-Your first sign-in is always the wallet, because signing a message is the only thing that proves the wallet is yours. After you have linked an account, the login screen offers it as a second way in.
+Your first sign-in is always the wallet, because signing a message is the only thing that proves the wallet is yours. After you have linked an account, the login screen, which **Connect Wallet** in the top bar opens, offers it as a second way in.
 
 It resolves, it does not create: signing in with a social account finds the wallet that account is linked to, and if it is linked to nothing the platform says so rather than making an account.
 
