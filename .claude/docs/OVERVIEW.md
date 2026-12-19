@@ -101,13 +101,13 @@ section where one is named: the fact.
 - `economy/fees-and-prizes.md`: Network fee; oracle, archival, audio and X announcement costs
 - `economy/fees-and-prizes.md`: How a dollar figure is priced
 - `economy/refunds-and-rent.md`: Withdraw windows and penalty; cancel penalty; who triggers a refund
-- `economy/refunds-and-rent.md`: Rent of the player account, and of a race account by lobby size
+- `economy/refunds-and-rent.md`: Rent of the player account, and of a race account by lobby size; what closing the player account returns and what delays it
 - `economy/refunds-and-rent.md`: The underfilled-start surcharge; very small SOL payouts
 - `economy/spl-tokens.md`: The token account deposit; the address line in a currency picker
 - `economy/player-vault.md`, "Where your winnings land": The payout target, what it covers and its one exception
 - `economy/creator-fee-share.md`: Creator Fee Share percentages and which races earn it
 - `races/delegated-play.md`: Delegation: what it covers and never can, durations, the per-action charge
-- `trust/verification.md`: Verification: providers, when it is offered, one-way, a second account
+- `trust/verification.md`: Verification: providers, when it is offered, removing an account, how closing the player account undoes it, a second account
 - `trust/fairness.md`: The oracle's deadline; why ORAO
 - `introduction/how-it-works.md`: Finalization and starting, and who may send each
 - `nfts/boosts.md`: The boost cap, the win rates, no-boost races

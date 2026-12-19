@@ -102,7 +102,9 @@ That rent is what Solana requires to keep an account open. It sits apart from yo
 
 An account opened when the rate was higher held more rent than it needs now. The difference, about 0.0015 SOL for the oldest accounts, shows in your Play Balance, and you can spend it or withdraw it like any other balance.
 
-It is refundable too. The close button on the Player page returns everything in one transaction: your SOL, every token balance and the rent. Your race history resets, and the account comes back on your next race, so the rent is only held while you are using the platform.
+It is refundable too. The close button on the Player page returns everything in one transaction: your SOL, every token balance and the rent. The race history on that account resets, a verified wallet [loses its verification](../trust/verification.md#removing-a-linked-account), and the account comes back on your next race, so the rent is only held while you are using the platform.
+
+Two things make you wait before closing: being on a team while a tournament is active, and having used any of your [daily races](../races/daily-races.md), until that window ends.
 
 <figure><img src="../../.gitbook/assets/economy/app-close-account-button-banner.png" alt="The close player account button on the Player page with the refundable rent stated"><figcaption><p>One transaction returns your SOL, your tokens and the rent.</p></figcaption></figure>
 

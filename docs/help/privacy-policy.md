@@ -71,14 +71,15 @@ We use a cookie to keep you signed in. It expires on its own, and signing out re
 
 - **Server logs:** about two weeks. An address blocked for abuse can be kept for longer.
 - **YouTube data:** refreshed or removed within 30 days.
-- **Your profile, linked accounts and game history:** while the platform needs them to run, or until we act on a request to delete them.
+- **Your profile, linked accounts and game history:** while the platform needs them to run, until you remove them yourself where that is possible, or until we act on a request to delete them.
 - **Blockchain and IPFS data:** permanent, as explained above.
 
 ## Your choices
 
 - You can browse the site as a guest, without a wallet or an account.
 - You can change your nickname and avatar at any time.
-- You can remove some linked accounts from your profile. To remove the account that verified your wallet, write to us. The verification recorded on the blockchain will remain.
+- You can remove some linked accounts from your profile, including a YouTube channel or an EVM wallet.
+- You can close your player account from your profile. If your wallet is verified, this removes the verification and the social accounts linked to it from our records. A linked YouTube channel or EVM wallet is not removed with it, so remove those first. Your nickname, avatar and game history stay until you ask us to delete them. Past transactions on the blockchain will remain.
 - You can ask us for a copy of your data, or ask us to correct or delete it. Write to [contact@theluckyducks.com](mailto:contact@theluckyducks.com). We may ask you to sign a message with your wallet, to confirm that it is yours. We will never ask for your seed phrase.
 
 Depending on where you live, you may also have the right to complain to your local data protection authority.

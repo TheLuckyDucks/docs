@@ -1,6 +1,6 @@
 ---
 icon: circle-check
-description: Linking an off-platform identity to your wallet, what it unlocks, what it stores, and why it is one-way.
+description: Linking an off-platform identity to your wallet, what it unlocks, what it stores, and how to remove it.
 ---
 
 # Player verification
@@ -86,7 +86,7 @@ It is off by default, and you toggle it from the Player page once Telegram-verif
 The platform stores only what it needs: a stable identifier from the provider, your display name and your avatar image. It never receives your email, phone number or any other personal data, and the permission you give covers only what confirms you control the account. The [Privacy policy](../help/privacy-policy.md) covers everything else the platform keeps.
 
 {% hint style="danger" %}
-Verification is one-way. There is no unverify: nothing on the platform, and no instruction in the program, sets the flag back. Link an account deliberately rather than to try it out.
+Verification has no off switch of its own. The only way to undo it is to [close your player account](../economy/refunds-and-rent.md#your-player-account-rent), which also removes every social account linked to your wallet. Link an account deliberately rather than to try it out.
 {% endhint %}
 
 ## Multiple providers per wallet
@@ -124,6 +124,8 @@ A code is not offered to a wallet that already has an X account, and the link is
 An account you linked once your wallet was already verified is yours to remove: press its green tile on the verification tab, then confirm. That covers the sign-in tiles (GitHub, Discord, Google, Facebook, LinkedIn, Reddit and X) and the **Linked accounts** tiles, X however you linked it and YouTube.
 
 The account that verified your wallet is the exception. Its tile stays as it is, and pressing it tells you "This account verified your wallet, so only the team can remove it." If the team does remove it, your wallet stays verified, and that account can never verify or link another wallet.
+
+You can still take it off yourself by [closing your player account](../economy/refunds-and-rent.md#your-player-account-rent). That removes the verification and every social account linked to your wallet, the one that verified it included. A linked YouTube channel or EVM wallet stays, so remove those first if you want them gone too.
 
 A removed account can be linked again later, to the same wallet or another. Until you link one again, races that ask for X actions refuse you without X, and your raid comments stop counting without YouTube.
 
