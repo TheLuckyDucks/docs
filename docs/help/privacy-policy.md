@@ -11,6 +11,16 @@ This page explains what The Lucky Ducks collects when you use theluckyducks.com,
 
 **We never ask for your seed phrase, your private keys or your payment card details.** Anyone who asks for them in our name is not us.
 
+## Your wallet is your choice
+
+You do not need a wallet to look around. The races, the marketplace and our other pages can all be browsed as a guest, with no wallet and no account.
+
+A wallet is needed only when you play or trade with your own funds: to join a race, buy something or claim a prize. We never make you install a particular wallet app, and we do not choose one for you. You can use any Solana wallet your browser offers: a browser extension, a wallet app on your phone, or a hardware wallet such as a Ledger. When the sign-in screen finds no wallet, it names some well-known ones, such as Phantom, Solflare and Jupiter Mobile. Those are only examples: you do not have to use them, and we have no agreement with them.
+
+Your wallet app is your own software, made by another company under its own terms and privacy policy. We do not install it, run it or receive its data. We only see your public wallet address and the signatures you approve in it. We never ask for, see or store your seed phrase or private keys.
+
+If you have linked a social account such as X or Telegram to your wallet, you can sign in with that account instead. Even then, our site never asks for your keys.
+
 ## What we collect
 
 **Your wallet.** When you connect a wallet, we receive its public address. If you link an EVM wallet, we store that address too.
