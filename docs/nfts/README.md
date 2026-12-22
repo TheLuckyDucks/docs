@@ -80,6 +80,10 @@ If you got one somewhere else and the marketplace still shows the shadow, open y
 
 Runner NFTs and Mystery Boxes are never sold this way. It is a surprise and not a secret: once somebody has minted one, the item is an ordinary NFT in their wallet, and any explorer or market shows it.
 
+## NFTs as prizes
+
+An NFT can also be a prize. A sponsored race can put up [prize NFTs](../races/advanced-options.md#prize-nfts) from its creator, and anyone can add NFTs to [the jackpot](../competition/jackpot.md#prize-nfts). Either way the winners receive them in their wallet, and only NFTs from the collections the platform accepts can be put up.
+
 ## What about royalties
 
 The reward collections carry the Metaplex Core Royalties plugin because the standard wants it there, and the rate on it is **zero**. So no royalty is taken when you sell, on this marketplace or any other: what a buyer pays is what you receive, minus whatever that marketplace charges.

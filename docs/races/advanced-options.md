@@ -81,6 +81,20 @@ You fund the pool instead of the joiners, which is how giveaways and marketing r
 
 <figure><img src="../../.gitbook/assets/races/app-sponsored-race-toggle-banner.png" alt="The sponsored race toggle on the create form with the prize amount field open"><figcaption><p>You set the prize, and joiners enter for nothing.</p></figcaption></figure>
 
+### Prize NFTs
+
+A sponsored race can put up NFTs as prizes, beside the SOL or tokens you fund or in their place. The **Prize NFTs** card on the create form lists the NFTs in your wallet from the collections the platform accepts, and you pick up to 8 for each paid place: 1st on a winner-takes-all race, and 1st, 2nd and 3rd on a [podium](race-modes.md). A place can also have none.
+
+- **Accepted NFTs.** Metaplex Core NFTs, and standard Token Metadata NFTs. Programmable and compressed NFTs show in the list but cannot be put up yet, and an NFT from a collection the platform does not accept is refused.
+- **Deposited right after the race is created**, in one more wallet confirmation. If that step does not go through, the race is still created: add them from the race's details with **Add prize NFTs**.
+- **Only while nobody has joined.** Only you, the creator, can add prize NFTs, and only while the race is open and empty. Once the first player joins, the prize is fixed, so nobody joins a race whose prize changes afterwards.
+- **NFTs alone are enough.** You can set the prize amount to 0 and offer only NFTs. Such a race takes no players until it holds at least one.
+- **A small refundable deposit.** Solana asks for a little SOL to hold each NFT. It comes back to your wallet when the NFT leaves the race.
+
+The race card shows how many NFTs the race offers, and the race view lists each one with its picture and name, updated as they come and go. An NFT shown as **Missing** left the race's keeping on its own, burned or moved as its collection's rules allow, so it can no longer be paid out.
+
+When the race completes, each place's winner receives that place's NFTs in their wallet, sent for them: there is nothing to claim, and an NFT never goes to a [player vault](../economy/player-vault.md). A third place paid 0% still receives the NFTs set for it. If the race is cancelled or ends without a winner, every NFT goes back to your wallet.
+
 ### X actions to join
 
 A sponsored race with [X announcement](#x-announcement) on can ask its players to engage with the race's post on X before they join. Under the X announcement, pick any of **like**, **repost** and **reply**; pick none and joining asks for nothing. It costs nothing beyond the announcement, and while the platform's X link is switched off the option is not offered at all.

@@ -30,6 +30,8 @@ The penalty is flat, and the confirmation shows the exact figure. It does not sc
 
 <figure><img src="../../.gitbook/assets/races/app-cancel-race-confirm-banner.png" alt="The cancel confirmation dialog stating the refund to players and the flat SOL penalty to the creator"><figcaption><p>The exact penalty is on the confirmation, before you sign.</p></figcaption></figure>
 
+A sponsored race's [prize NFTs](advanced-options.md#prize-nfts) go back to your wallet when you cancel it, and when it expires or ends without a winner.
+
 A race that is ready to start cannot be cancelled. If yours had [start when underfilled](advanced-options.md#start-when-underfilled) on and enough players joined to reach the threshold, it goes ahead instead.
 
 The penalty is there to keep cancelling deliberate. Joiners committed real funds, and the charge stops creators pulling races on a whim.

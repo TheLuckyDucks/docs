@@ -24,7 +24,7 @@ The Lucky Ducks is duck racing, fully on chain. Every race is provably fair, eve
 
 A race is a random draw with an on-chain payout, so it works as one. Fund the prize yourself with a **sponsored race** and players join for nothing: the oracle picks the winner, the contract pays out, and nobody, the team included, can steer it.
 
-- **Give away tokens.** Sponsor the pot in SOL or any supported token, open the seats, and let the draw run. Winner takes all, or Podium Split pays three.
+- **Give away tokens.** Sponsor the pot in SOL or any supported token, open the seats, and let the draw run. Winner takes all, or Podium Split pays the top three in the shares you set, and third can be set to 0%.
 - **Keep it to your people.** Gate entry on holding your NFT collection or a minimum balance of your token, on Solana or on a supported chain such as Ethereum, Base or Polygon.
 - **Run a closed draw.** An invite list of wallets you choose, and only those wallets can enter.
 - **Prove it afterwards.** Every seed, ranking and transfer is on chain, so a winner who asks can check the draw themselves.

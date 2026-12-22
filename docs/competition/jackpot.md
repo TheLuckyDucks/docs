@@ -1,6 +1,6 @@
 ---
 icon: sack-dollar
-description: A pot of SOL and tokens that races pay into, won whole by one of the top players of each period. How a jackpot runs, who can win, how the winner is picked and how the prize is claimed.
+description: A pot of SOL and tokens that races pay into, with any NFTs players add, won whole by one of the top players of each period. How a jackpot runs, who can win, how the winner is picked and how the prize is claimed.
 ---
 
 # The jackpot
@@ -40,6 +40,16 @@ Two things about it matter on this page. The share is taken when the prize is cl
 <figure><img src="../../.gitbook/assets/competition/app-jackpot-race-chip-banner.png" alt="A race card header carrying the jackpot mark among its chips"><figcaption><p>The mark in a card's header: this race feeds the jackpot.</p></figcaption></figure>
 
 While a jackpot is running, anyone can also send SOL or a supported token straight to the pot, which is how a sponsor tops it up.
+
+### Prize NFTs
+
+Anyone can also add NFTs to the jackpot that is running: open the dropdown of what the pot holds and pick **Deposit NFTs**. It lists the NFTs in your wallet from the collections the platform accepts: Metaplex Core NFTs and standard Token Metadata NFTs. Programmable and compressed NFTs show in the list but cannot be added yet.
+
+- **Only the current jackpot takes them**, from the start of its period until its draw is settled. A jackpot that is paused, settled, cancelled or withdrawn refuses them.
+- **Up to 20 NFTs** can be added to one jackpot, by everyone together.
+- **A deposited NFT is never returned to you.** It is part of the jackpot from then on. Solana asks for a little SOL to hold each one, and that comes back to your wallet once the NFT is paid out.
+
+The Jackpot tab lists the jackpot's prize NFTs under **Prize NFTs**, updated as they come in. The winner receives every one of them, beside the SOL and the tokens. An NFT shown as **Missing** left the jackpot's keeping on its own, burned or moved as its collection's rules allow, so it can no longer be paid out.
 
 ## What the pot holds
 
@@ -109,7 +119,7 @@ What you can rely on:
 - **The dates are fixed in public.** A jackpot's start, end and length are written on chain when it starts and cannot be changed.
 - **The finalists are public before the random number exists**, so the list cannot be chosen to fit a result.
 - **Once the finalists are named, the pot can only go to the winner**, less the oracle fee for that draw's random number. From that moment nobody can stop the draw or redirect its prize, the platform included.
-- **Before that, the platform can cancel a jackpot.** A cancelled jackpot has no winner, what its pot holds goes to the platform, and a new jackpot opens with an empty pot. See [Between two jackpots](#between-two-jackpots).
+- **Before that, the platform can cancel or withdraw a jackpot.** Either way it has no winner. A cancelled jackpot's pot moves to the next jackpot, and a withdrawn one's goes to an account the platform names, in public on chain. See [Between two jackpots](#between-two-jackpots).
 
 {% hint style="info" %}
 The ranking is computed off chain, like tournament standings, which is what lets the rules change between periods. What the chain guarantees is everything after it: the list is fixed before the randomness, the pick follows from the two, and the prize cannot go to anyone but that finalist.
@@ -119,14 +129,15 @@ The ranking is computed off chain, like tournament standings, which is what lets
 
 Jackpots follow each other with no gap, unless the platform holds the next one back. For a race, what counts is the moment its prize is claimed, not when the race was created, and the create form says whether a jackpot is running right now.
 
-| Situation                                            | What happens                                                                                                                                                                                            |
-| ---------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| The winner is being drawn, which takes a few minutes | Races keep paying into the pot that is being drawn. The next jackpot starts the moment there is a winner, with standings from zero                                                                      |
-| Nobody qualified, or the pot is empty                | There is no draw. The period still ends on its day, the pot keeps whatever it holds, and the next jackpot starts with that pot and fresh standings                                                      |
-| The platform holds the next jackpot back             | The Jackpot tab shows that none is running. Nothing is collected meanwhile: a prize claimed then pays no jackpot share, and its winners keep it. A jackpot that is already running is never interrupted |
-| The platform's rate is zero                          | New races stop feeding the pot. The jackpot that is running still ends as usual, and no new one starts while the rate is zero                                                                           |
-| The random number is late                            | The draw waits, and the number is asked for again for the same finalists. A draw that has started is never cancelled                                                                                    |
-| The platform cancels a jackpot before its draw       | It ends with no winner and what its pot holds goes to the platform. A new jackpot opens with an empty pot and standings from zero. Once the finalists are named this is no longer possible              |
+| Situation                                            | What happens                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| ---------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| The winner is being drawn, which takes a few minutes | Races keep paying into the pot that is being drawn. The next jackpot starts the moment there is a winner, with standings from zero                                                                                                                                                                                                                                                                                                   |
+| Nobody qualified, or the pot is empty                | There is no draw. The period still ends on its day, and everything the pot holds, SOL, tokens and NFTs, moves to the next jackpot, which has a new number and fresh standings                                                                                                                                                                                                                                                        |
+| The platform holds the next jackpot back             | The Jackpot tab shows that none is running. Nothing is collected meanwhile: a prize claimed then pays no jackpot share, and its winners keep it. A pot moved over from the last jackpot waits in the next one. A jackpot that is already running is never interrupted                                                                                                                                                                |
+| The platform's rate is zero                          | New races stop feeding the pot. The jackpot that is running still ends as usual, and no new one starts while the rate is zero                                                                                                                                                                                                                                                                                                        |
+| The random number is late                            | The draw waits, and the number is asked for again for the same finalists. A draw that has started is never cancelled                                                                                                                                                                                                                                                                                                                 |
+| The platform cancels a jackpot before its draw       | It ends with no winner, and everything its pot holds, SOL, tokens and NFTs, moves to the next jackpot. The platform never keeps it. The next jackpot starts with standings from zero. Once the finalists are named this is no longer possible                                                                                                                                                                                        |
+| The platform withdraws a jackpot before its draw     | It ends with no winner and no finalists, and everything its pot holds, SOL, tokens and NFTs, goes to an account the platform names instead of moving to the next jackpot. Until the next jackpot starts, races pay nothing into it. The next one starts empty, with standings from zero. Every withdrawal is public on chain: which jackpot, what it held and where it went. Once the finalists are named this is no longer possible |
 
 ## Claiming the prize
 
@@ -136,6 +147,7 @@ A jackpot is claimed, like a race prize. Win one and the Jackpot tab shows your 
 
 - **You receive everything the pot held**: its SOL and every token, each in its own currency.
 - **It lands in your wallet or your player vault**, following the same [payout target](../economy/player-vault.md#where-your-winnings-land) your race prizes use.
+- **Its prize NFTs are sent to you, not claimed.** They arrive in your wallet on their own once the draw is settled, even if your winnings otherwise go to your player vault.
 - **A token you have never held needs a token account**, with the small deposit Solana asks to keep one open ([SPL token races](../economy/spl-tokens.md#how-a-token-race-works) has the figure). The claim opens it and you pay it. It is yours, and comes back if you ever close the account.
 - **A pot with many tokens is claimed in several transactions.** The app sends them in order and tells you how many are left.
 

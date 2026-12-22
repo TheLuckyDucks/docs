@@ -67,7 +67,7 @@ First place takes the whole pool, minus fees. The cleanest format for a small ra
 {% endtab %}
 
 {% tab title="Podium split" %}
-The pot is split between first, second and third. Needs at least 3 players, and suits a big lobby. [Race modes](race-modes.md) has the split.
+The pot is split between first, second and third. Needs at least 3 players, and suits a big lobby. You choose each place's share, and [Race modes](race-modes.md) has the rules.
 {% endtab %}
 {% endtabs %}
 
@@ -84,7 +84,7 @@ All off by default, and most need a Runner NFT: [Runner NFTs](../nfts/runners.md
 - **Custom track**. A Track NFT you own as the background.
 - **Start when underfilled**. Lets the race launch short of max players once the join timeout passes. See [Advanced options](advanced-options.md).
 - **Host without playing**. Create without taking a seat. Not available for 1v1, and the host gives up the Creator Fee Share. See [Hosting, cancelling, and refunds](hosting-and-cancelling.md).
-- **Sponsored race**. You fund the pool, players join free. Good for giveaways.
+- **Sponsored race**. You fund the pool, players join free. Good for giveaways. It can also put up [NFTs as prizes](advanced-options.md#prize-nfts).
 - **No-boost race**. Boost NFTs off for everyone, yourself included. See [No-boost races](../nfts/boosts.md#no-boost-races).
 - **Join setting**. Open by default, or limited to verified players, an invite list, NFT holders or token holders. See [Race access and gating](access-and-gating.md).
 - **Minimum account age**. Keeps fresh wallets out by requiring a player account of a certain age. See [Advanced options](advanced-options.md#minimum-account-age).

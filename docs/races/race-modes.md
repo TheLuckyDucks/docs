@@ -17,17 +17,17 @@ A 5 player race with a 0.1 SOL entry fee has a 0.5 SOL pool. At a 7.5% platform 
 {% endtab %}
 
 {% tab title="Podium Split" %}
-The pool is divided between the top three:
+The pool is divided between the top three, in shares the race's creator chooses. The create form suggests the platform's current split, and the creator can change it within these rules:
 
-- **1st place**: 50%
-- **2nd place**: 30%
-- **3rd place**: 20%
+- Whole percentages that add up to 100.
+- 1st gets at least as much as 2nd, and 2nd at least as much as 3rd.
+- 2nd gets at least 1%. 3rd can get 0%, and then third place is paid no SOL or tokens.
 
-It needs at least 3 players, and the percentages are fixed on chain, so no race can change them.
+The split is fixed when the race is created, and the race's details show what each place is paid. It needs at least 3 players.
 
 Reach for it when you want more players to leave with something, or when the entry fee is moderate enough that three smaller payouts still matter.
 
-A 10 player race with a 0.05 SOL entry fee has a 0.5 SOL pool. At a 10% platform fee and with no jackpot fee, the three places receive 0.225, 0.135 and 0.09 SOL.
+A 10 player race with a 0.05 SOL entry fee has a 0.5 SOL pool. At a 10% platform fee, with no jackpot fee and a 50, 30 and 20 split, the three places receive 0.225, 0.135 and 0.09 SOL.
 {% endtab %}
 {% endtabs %}
 
