@@ -92,7 +92,7 @@ section where one is named: the fact.
 - `races/creating-a-race.md`, "Feeding the jackpot": The "feeds the jackpot" choice on the form
 - `races/advanced-options.md`, "Custom join timeout": Join window: the default and the custom range
 - `races/advanced-options.md`: Race name length; the minimum account age range
-- `races/advanced-options.md`, "Prize NFTs": Prize NFTs on a sponsored race: which NFTs, the limit of 8 per paid place, when they can be added, where they go
+- `races/advanced-options.md`, "Prize NFTs": Prize NFTs on a sponsored race: which NFTs, the limit of 4 per race, put up with the race in one approval, where they go
 - `nfts/runners.md`, "What it unlocks": Everything a Runner unlocks
 - `races/access-and-gating.md`: Which join settings need a Runner; allowlist size; the NFT gate's cap
 - `races/daily-races.md`: Daily allowance: the limits, the window, the creation cooldown
@@ -118,7 +118,7 @@ section where one is named: the fact.
 - `competition/tournaments.md`: Tournament scoring, the pot, its fee ceiling, claiming
 - `competition/rematches.md`: Rematch rules, windows, chain depth, why race numbers skip
 - `competition/jackpot.md`: Jackpot period, finalists, the draw, cancelling, withdrawing, claiming
-- `competition/jackpot.md`, "Prize NFTs": NFTs added to the jackpot: who, when, the limit of 20, never returned, moved on when a jackpot is cancelled
+- `competition/jackpot.md`, "Prize NFTs": NFTs added to the jackpot: who, when, the limit of 8, never returned, moved on when a jackpot is cancelled
 - `arcade/README.md`: Each game's XP per day, the boards and a Telegram account's best moving to a wallet
 - `arcade/lucky-<game>.md`: That game's rules, controls and scoring
 - `help/telegram-bot.md`: Jackpot posts in Telegram; raid point weights; how a card names you

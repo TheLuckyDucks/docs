@@ -83,11 +83,11 @@ You fund the pool instead of the joiners, which is how giveaways and marketing r
 
 ### Prize NFTs
 
-A sponsored race can put up NFTs as prizes, beside the SOL or tokens you fund or in their place. The **Prize NFTs** card on the create form lists the NFTs in your wallet from the collections the platform accepts, and you pick up to 8 for each paid place: 1st on a winner-takes-all race, and 1st, 2nd and 3rd on a [podium](race-modes.md). A place can also have none.
+A sponsored race can put up NFTs as prizes, beside the SOL or tokens you fund or in their place. The **Prize NFTs** card on the create form lists the NFTs in your wallet from the collections the platform accepts, and you pick up to 4 in all, spread over the paid places as you like: 1st on a winner-takes-all race, and 1st, 2nd and 3rd on a [podium](race-modes.md), for example all 4 for the winner, or 2 for 1st, 1 for 2nd and 1 for 3rd. A place can also have none.
 
-- **Accepted NFTs.** Metaplex Core NFTs, and standard Token Metadata NFTs. Programmable and compressed NFTs show in the list but cannot be put up yet, and an NFT from a collection the platform does not accept is refused.
-- **Deposited right after the race is created**, in one more wallet confirmation. If that step does not go through, the race is still created: add them from the race's details with **Add prize NFTs**.
-- **Only while nobody has joined.** Only you, the creator, can add prize NFTs, and only while the race is open and empty. Once the first player joins, the prize is fixed, so nobody joins a race whose prize changes afterwards.
+- **Accepted NFTs.** Metaplex Core NFTs, and standard Token Metadata NFTs. Programmable and compressed NFTs show in the list but cannot be put up yet, and an NFT from a collection the platform does not accept is refused. A Token Metadata NFT takes about twice the room of a Core one in the transaction, so on a race paid in a token you may fit fewer of them. The list greys out any NFT that would no longer fit, and stops at 4.
+- **Put up with the race, in one wallet approval.** The race and its NFTs are approved together in a single transaction, so a race is never created without the NFTs you picked.
+- **Only while nobody has joined.** Only you, the creator, can add more prize NFTs later, from the race's details with **Add prize NFTs**, and only while the race is open and empty. Those put up with the race count toward the 4. Once the first player joins, the prize is fixed, so nobody joins a race whose prize changes afterwards.
 - **NFTs alone are enough.** You can set the prize amount to 0 and offer only NFTs. Such a race takes no players until it holds at least one.
 - **A small refundable deposit.** Solana asks for a little SOL to hold each NFT. It comes back to your wallet when the NFT leaves the race.
 

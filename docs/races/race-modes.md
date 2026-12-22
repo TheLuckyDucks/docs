@@ -23,6 +23,8 @@ The pool is divided between the top three, in shares the race's creator chooses.
 - 1st gets at least as much as 2nd, and 2nd at least as much as 3rd.
 - 2nd gets at least 1%. 3rd can get 0%, and then third place is paid no SOL or tokens.
 
+On the create form the shares are behind the settings button beside the race mode. They open by themselves while the shares do not add up to 100% or 2nd is at 0%, and stay open until that is fixed.
+
 The split is fixed when the race is created, and the race's details show what each place is paid. It needs at least 3 players.
 
 Reach for it when you want more players to leave with something, or when the entry fee is moderate enough that three smaller payouts still matter.
