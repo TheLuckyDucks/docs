@@ -82,7 +82,7 @@ Runner NFTs and Mystery Boxes are never sold this way. It is a surprise and not 
 
 ## NFTs as prizes
 
-An NFT can also be a prize. A sponsored race can put up [prize NFTs](../races/advanced-options.md#prize-nfts) from its creator, and anyone can add NFTs to [the jackpot](../competition/jackpot.md#prize-nfts). Either way the winners receive them in their wallet, and only NFTs from the collections the platform accepts can be put up.
+An NFT can also be a prize. A sponsored race can put up [prize NFTs](../races/advanced-options.md#prize-nfts) from its creator, and anyone can add NFTs to [the jackpot](../competition/jackpot.md#prize-nfts). Either way the winners receive them in their wallet, and only NFTs from the collections the platform accepts can be put up. A tournament takes no prize NFTs: how many winners it has is not known in advance.
 
 ## What about royalties
 

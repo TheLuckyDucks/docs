@@ -83,7 +83,7 @@ Worked example: a 1 SOL pool with a 7.5% platform fee and a 5% jackpot fee. The 
 
 **Where you see the two fees.** The create form adds them into one **Fee** figure, so a race that feeds the jackpot shows more than its tier rate there: see [Entry fee](../races/creating-a-race.md#entry-fee). A race's details state them apart, in a **Platform Fee** box and, on a race that feeds the jackpot, a **Jackpot Fee** box. When the jackpot's share is not being taken, that box says so: **Paused, not collected** on a race still to be paid out, **Not collected** on one already paid.
 
-A refund, a cancelled race and a tournament prize pay no jackpot fee.
+A refund and a cancelled race pay no jackpot fee, nor does a sponsored race whose prize is NFTs alone. A tournament prize pays one only when the platform created the tournament to feed the jackpot: see [Tournaments](../competition/tournaments.md#the-pot-and-who-gets-it).
 
 On a token race, the first claim that brings a token into the current jackpot opens the jackpot's account for that token and adds the token to its list. That costs a small amount of rent, under 0.001 SOL, paid by whoever sends the claim, and it is not returned. Every later claim in that token pays nothing for it until the next jackpot.
 

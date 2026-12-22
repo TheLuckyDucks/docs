@@ -35,6 +35,8 @@ The Jackpot tab shows where the current one stands. At the top are the pot and a
 
 While a jackpot is running, every race that pays out sends a share of its prize pool to the pot, in the currency the race was run in: SOL from a SOL race, the token from a token race. That share is the jackpot fee. It sits beside the platform fee, and winners receive the pool less both. [Fees and prizes](../economy/fees-and-prizes.md#the-jackpot-fee) has the rest: the rate and its ceiling, the arithmetic, what pays none, and how a race's creator switches it off for that race.
 
+A [tournament](tournaments.md#the-pot-and-who-gets-it) the platform sets to feed the jackpot pays into it too: a share of its prize, in the prize's currency, taken in one go when the prize is claimed.
+
 Two things about it matter on this page. The share is taken when the prize is claimed, and only [while a jackpot is running](#between-two-jackpots). And a race that feeds the jackpot carries the jackpot mark, while one that does not shows none and its winners keep that share.
 
 <figure><img src="../../.gitbook/assets/competition/app-jackpot-race-chip-banner.png" alt="A race card header carrying the jackpot mark among its chips"><figcaption><p>The mark in a card's header: this race feeds the jackpot.</p></figcaption></figure>

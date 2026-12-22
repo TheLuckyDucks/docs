@@ -42,15 +42,15 @@ Only races finalized on chain count. One still in its lobby, waiting on randomne
 
 Every rule is a **per-player average**, so size alone wins nothing: 10 members racing once each score exactly what 1 member racing 10 times scores.
 
-| Family                                                     | Scored on                                                                                                           |
-| ---------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
-| Wins, races, XP, SOL volume, token volume, podium finishes | The average per member, one rule per metric                                                                         |
-| Weighted                                                   | Average wins at 60 percent plus average races at 40 percent                                                         |
-| Duels                                                      | Points from 1v1 rematches, doubled against another team or a solo racer                                             |
+| Family                                                     | Scored on                                                                                                                    |
+| ---------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| Wins, races, XP, SOL volume, token volume, podium finishes | The average per member, one rule per metric                                                                                  |
+| Weighted                                                   | Average wins at 60 percent plus average races at 40 percent                                                                  |
+| Duels                                                      | Points from 1v1 rematches, doubled against another team or a solo racer                                                      |
 | Worst results                                              | Two rules: races not won, or last places, at 60 percent plus races run at 40 percent. Losing counts, and so does taking part |
-| Creators                                                   | Most completed races created per member                                                                             |
-| Biggest races                                              | Bigger lobbies score more, with a bonus for a mixed lobby                                                           |
-| NFT and token rules                                        | Races per member, where races using a Boost, a Cosmetic, or the tournament's paired collection or token count twice |
+| Creators                                                   | Most completed races created per member                                                                                      |
+| Biggest races                                              | Bigger lobbies score more, with a bonus for a mixed lobby                                                                    |
+| NFT and token rules                                        | Races per member, where races using a Boost, a Cosmetic, or the tournament's paired collection or token count twice          |
 
 The first family carries a **diversity bonus**: 10 percent per outside team or solo racer you meet, averaged across your races, so racing only your own members scores least. The other rules already account for outside play and take no bonus.
 
@@ -66,7 +66,9 @@ The platform funds the pot when it creates the tournament, in SOL or a [supporte
 
 The **winning team takes all of it**, split equally between its members. No second or third place. A pot that will not divide exactly leaves a tiny remainder, and the first winner in the list gets it.
 
-A platform fee comes off the pot before the split, set per tournament and never above 10 percent. A tournament pot pays no [jackpot fee](../economy/fees-and-prizes.md#the-jackpot-fee). The races played in it do, like any other.
+A platform fee comes off the pot before the split, set per tournament and never above 10 percent. The races played in it pay the [jackpot fee](../economy/fees-and-prizes.md#the-jackpot-fee) like any other.
+
+**A tournament can also feed the [jackpot](jackpot.md).** The platform chooses when it creates the tournament, and the tournament's rules then say what percentage of the prize goes into the jackpot. That is the rate races paid the jackpot when the tournament was created. The share comes off the pot beside the platform fee, so the winners split what is left after both, and the share shown on the claim button already has both taken off. It leaves in one go when the prize is claimed, before any winner is paid, never out of each winner's payout. If no jackpot is collecting at that moment (see [Between two jackpots](jackpot.md#between-two-jackpots)), or the jackpot cannot take a token pot's token, nothing goes to it and the winners keep that share. A tournament that does not feed the jackpot pays nothing into it.
 
 {% hint style="success" %}
 Standings are computed off chain, which is what lets a rule change between tournaments without touching the program. The platform writes the team at the top of those standings as the winner, scored on the tournament's rule and counting only teams that meet its minimum size, and refuses to write any other. From that point the payout is the program's to make and nobody can alter the list.
@@ -93,7 +95,7 @@ The first transaction opens a small account that tracks the progress. Whoever se
 On a SOL pot, the winners still waiting sometimes have to be paid together in one last transaction: Solana will not leave the pot's account holding a leftover smaller than that deposit, and paying everyone left empties it instead. If your wallet cannot sign a transaction that large, the claim stops before you are asked to sign anything more and says so. Nothing is lost: a teammate whose wallet supports larger transactions can finish it, and so can the platform acting for one of you.
 
 {% hint style="success" %}
-The platform fee comes out on the last transaction, after every winner has been paid. A claim that stalls part way never leaves the platform paid and the team waiting.
+The platform fee comes out on the last transaction, after every winner has been paid. A claim that stalls part way never leaves the platform paid and the team waiting. The jackpot's share, on a tournament that feeds it, leaves with the first transaction, and every share is still the same amount it would be in one go.
 {% endhint %}
 
 Each winner's share goes where that winner chose to receive winnings: their wallet, or their [vault](../economy/player-vault.md#where-your-winnings-land). The choice is per player, so a team can be paid to both in one claim, and nobody starting the claim can change it for a teammate.
