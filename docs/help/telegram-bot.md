@@ -37,13 +37,13 @@ The bot answers these only in groups the team has set it up in, and each group a
 
 ## Race announcements
 
-The bot posts a card when a race opens, and again for wins and prize claims, each linking to the race on the site. A race card carries the name, the entry fee and prize, with any [prize NFTs](../races/advanced-options.md#prize-nfts) and, on a podium, a line for each place that has some, the seats, the mode, who may join, the duration and join window, and the creator. Extras appear as their own rows when they apply: a sponsored badge, a minimum account age, a Track, AI commentary, a flexible start threshold, and whether boosts are allowed or disabled. A rematch says so instead, with its depth and the race the chain started from.
+The bot posts a card when a race opens, and again for wins and prize claims, each linking to the race on the site. A race card carries the name, the entry fee and prize, with each [prize NFT](../races/advanced-options.md#prize-nfts) named on a line of its own, and on a podium the place it goes to, the seats, the mode, who may join, the duration and join window, and the creator. Extras appear as their own rows when they apply: a sponsored badge, a minimum account age, a Track, AI commentary, a flexible start threshold, and whether boosts are allowed or disabled. A rematch says so instead, with its depth and the race the chain started from.
 
-<figure><img src="../../.gitbook/assets/help/tg-race-announcement-banner.png" alt="A New Race post by the bot: the race's picture, then its name, entry fee, a prize of SOL plus 3 NFTs with a line each for the NFTs of 1st and 2nd place, seats, mode, who may join, duration, join window, boosts and creator, with the Join on dApp button" width="375"><figcaption><p>Announcements carry the race link, so the group can join from the chat.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/help/tg-race-announcement-banner.png" alt="A New Race post by the bot: the race's picture, then its name, entry fee, a prize of SOL and 3 NFTs, each NFT on its own line by name under the place it goes to, seats, mode, who may join, duration, join window, boosts and creator, with the Join on dApp button" width="375"><figcaption><p>Announcements carry the race link, so the group can join from the chat.</p></figcaption></figure>
 
-When a race finishes, its post names what each winner won, NFTs included. A sponsored race's says only that there are winners.
+When a race finishes, its post says what each paid place's winner won, each NFT by its name. A winner's single prize sits on their line; once any place has several, every place lists its prizes on a line each under it. A sponsored race's names no winner, only that there are winners and what each place won.
 
-<figure><img src="../../.gitbook/assets/help/tg-race-results-banner.png" alt="A Race finished post by the bot: the race's picture, then 1st, 2nd and 3rd place, each with the SOL they won, and 1st and 2nd with their place's NFTs, with the Replay on Telegram and View on dApp buttons" width="375"><figcaption><p>Each place's NFTs go to whoever finished there.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/help/tg-race-results-banner.png" alt="A Race finished post by the bot: the race's picture, then 1st, 2nd and 3rd place, each with its prizes on a line each: its SOL, and for 1st and 2nd their NFTs by name, with the Replay on Telegram and View on dApp buttons" width="375"><figcaption><p>Each place's NFTs go to whoever finished there.</p></figcaption></figure>
 
 ### Why two groups show different races
 
@@ -64,6 +64,10 @@ Your handle is shown only if you opted in, and the same switch turns it off agai
 A Lucky Fight between two players gets a result post in the group, with **Rematch** and **Replay** buttons. See [Lucky Fight](../arcade/lucky-fight.md).
 
 Groups that turn it on also see a post whenever a player opens a game to others: a Lucky Fight challenge, a Lucky Squad or a Lucky Flaps flock, over the game's animated picture, with the seats taken and a button to join. A game waiting for particular players names them, and only they can take those seats. A game started from a command such as `/fight @handle` already has its own post, so it gets no second one. A group keeps one such post for each game: a new one replaces the last.
+
+## Breadcrumbs 🍞
+
+In a group that has them on, chatting earns **Breadcrumbs**, an XP of the group's own with ranks, badges and games: `/rank`, `/top`, `/dabble`, `/steal` and more, and `/breadcrumbs` explains them with the group's own figures. See [Breadcrumbs](breadcrumbs.md).
 
 ## Jackpot announcements
 

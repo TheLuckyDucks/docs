@@ -77,21 +77,21 @@ One thing to know before you tick it: once enough players have joined to reach y
 
 ## Sponsored race
 
-You fund the pool instead of the joiners, which is how giveaways and marketing races work. Set the prize when you create, and players enter free. The platform fee still comes out of what you sponsored, and so does the [jackpot fee](../economy/fees-and-prizes.md#the-jackpot-fee), unless you switch it off.
+You fund the pool instead of the joiners, which is how giveaways and marketing races work. Set the prize when you create, and players enter free. A SOL prize is at least 0.01 SOL, the platform's minimum entry fee, and a smaller one is raised to it when you leave the field. The one exception is a prize of 0 beside [prize NFTs](#prize-nfts). With no prize and no prize NFT, the prize field turns red and **Create** stays off. The platform fee still comes out of what you sponsored, and so does the [jackpot fee](../economy/fees-and-prizes.md#the-jackpot-fee), unless you switch it off.
 
 <figure><img src="../../.gitbook/assets/races/app-sponsored-race-toggle-banner.png" alt="The sponsored race toggle on the create form with the prize amount field open"><figcaption><p>You set the prize, and joiners enter for nothing.</p></figcaption></figure>
 
 ### Prize NFTs
 
-A sponsored race can put up NFTs as prizes, beside the SOL or tokens you fund or in their place. The **Prize NFTs** card on the create form lists the NFTs in your wallet from the collections the platform accepts, and you pick up to 4 in all, spread over the paid places as you like: 1st on a winner-takes-all race, and 1st, 2nd and 3rd on a [podium](race-modes.md), for example all 4 for the winner, or 2 for 1st, 1 for 2nd and 1 for 3rd. A place can also have none.
+A sponsored race can put up NFTs as prizes, beside the SOL or tokens you fund or in their place. The **Prize NFT** card on the create form lists the NFTs in your wallet from the collections the platform accepts, and you pick up to 4 in all, spread over the paid places as you like: 1st on a winner-takes-all race, and 1st, 2nd and 3rd on a [podium](race-modes.md), for example all 4 for the winner, or 2 for 1st, 1 for 2nd and 1 for 3rd. A place can also have none.
 
 - **Accepted NFTs.** Metaplex Core NFTs, and standard Token Metadata NFTs. Programmable and compressed NFTs show in the list but cannot be put up yet, and an NFT from a collection the platform does not accept is refused. A Token Metadata NFT takes about twice the room of a Core one in the transaction, so on a race paid in a token you may fit fewer of them. The list greys out any NFT that would no longer fit, and stops at 4.
 - **Put up with the race, in one wallet approval.** The race and its NFTs are approved together in a single transaction, so a race is never created without the NFTs you picked.
-- **Only while nobody has joined.** Only you, the creator, can add more prize NFTs later, from the race's details with **Add prize NFTs**, and only while the race is open and empty. Those put up with the race count toward the 4. Once the first player joins, the prize is fixed, so nobody joins a race whose prize changes afterwards.
+- **Only while nobody has joined.** Only you, the creator, can add more prize NFTs later, from the race's details with **Add prize NFT**, and only while the race is open and empty. Those put up with the race count toward the 4. Once the first player joins, the prize is fixed, so nobody joins a race whose prize changes afterwards.
 - **NFTs alone are enough.** You can set the prize amount to 0 and offer only NFTs. Such a race takes no players until it holds at least one, and it does not feed the jackpot.
 - **A small refundable deposit.** Solana asks for a little SOL to hold each NFT. It comes back to your wallet when the NFT leaves the race.
 
-The race card shows how many NFTs the race offers, and the race view lists each one with its picture and name, updated as they come and go. An NFT shown as **Missing** left the race's keeping on its own, burned or moved as its collection's rules allow, so it can no longer be paid out.
+The race card shows how many NFTs the race offers. In the race view, the **Prize NFT** box lists each one with its picture and name, and about what it is worth in dollars when [dollar figures](../help/preferences.md) are on, updated as they come and go. The box starts closed: tap it to open it. An NFT shown as **Missing** left the race's keeping on its own, burned or moved as its collection's rules allow, so it can no longer be paid out.
 
 When the race completes, each place's winner receives that place's NFTs in their wallet, sent for them: there is nothing to claim, and an NFT never goes to a [player vault](../economy/player-vault.md). A third place paid 0% still receives the NFTs set for it. If the race is cancelled or ends without a winner, every NFT goes back to your wallet.
 

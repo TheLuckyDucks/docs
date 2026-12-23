@@ -64,6 +64,15 @@ const ROWS = {
     "last_place_100",
     "last_place_250",
   ],
+  "docs-badges-breadcrumbs": [
+    "community_50",
+    "community_250",
+    "community_1000",
+    "community_3000",
+    "community_7500",
+    "community_15000",
+    "community_30000",
+  ],
 };
 
 const MEDAL_SIDE = 256;

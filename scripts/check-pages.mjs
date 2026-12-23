@@ -48,6 +48,7 @@ const SINGLE_ASSETS = new Set([
   "docs-badges-lucky-squad.png",
   "docs-badges-losing-streak.png",
   "docs-badges-last-place.png",
+  "docs-badges-breadcrumbs.png",
 ]);
 // A card cover fills a hidden `data-card-cover` column rather than a figure:
 // one 16:9 file, no viewport pair. One prefix per card table.

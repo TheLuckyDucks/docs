@@ -258,6 +258,22 @@ From the raid leaderboard. Link and verify your X account, or link your YouTube 
 
 Raid points come from likes, reposts and replies on The Lucky Ducks raid posts on X, and comments on its raided YouTube videos, weighted as [the Telegram bot](../help/telegram-bot.md#earn-points-on-the-raid-leaderboard) page says, and they feed your XP too. A post raided in several groups counts as one raid.
 
+## Breadcrumbs 🍞
+
+The ranks of [Breadcrumbs](../help/breadcrumbs.md), the XP you earn by chatting in a Lucky Ducks Telegram group, each reached in any one group. They go to the wallet your Telegram account is linked to.
+
+| Badge          | Emoji | How to earn                                |
+| -------------- | ----- | ------------------------------------------ |
+| Duckling       | 🐣    | Earn 50 Breadcrumbs in a Telegram chat     |
+| Paddler        | 💦    | Earn 250 Breadcrumbs in a Telegram chat    |
+| Quacker        | 📣    | Earn 1,000 Breadcrumbs in a Telegram chat  |
+| Drake          | 🦆    | Earn 3,000 Breadcrumbs in a Telegram chat  |
+| Mallard        | 🌿    | Earn 7,500 Breadcrumbs in a Telegram chat  |
+| Golden Duck    | 🏅    | Earn 15,000 Breadcrumbs in a Telegram chat |
+| Legendary Duck | 👑    | Earn 30,000 Breadcrumbs in a Telegram chat |
+
+<figure><img src="../../.gitbook/assets/competition/docs-badges-breadcrumbs.png" alt="The seven Breadcrumbs badges as pixel-art medals, a slice of bread on each: Duckling, Paddler, Quacker, Drake, Mallard, Golden Duck and Legendary Duck"><figcaption><p>Breadcrumbs: 50, 250, 1,000, 3,000, 7,500, 15,000 and 30,000 earned.</p></figcaption></figure>
+
 ## Rare 💎
 
 One off achievements rather than ladders.

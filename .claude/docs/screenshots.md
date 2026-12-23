@@ -277,6 +277,7 @@ Single files in the same folder, all artwork:
 - `docs-badges-lucky-squad.png`: `competition/badges.md`; Squad Recruit, Reed Commando and Squad Legend, side by side
 - `docs-badges-losing-streak.png`: `competition/badges.md`; Unlucky Duck, Lame Duck, Cursed Duck and Lost Cause, side by side
 - `docs-badges-last-place.png`: `competition/badges.md`; Tail Feather, Back Marker, Rear Guard, Wooden Spoon and Lanterne Rouge, side by side
+- `docs-badges-breadcrumbs.png`: `competition/badges.md`; Duckling, Paddler, Quacker, Drake, Mallard, Golden Duck and Legendary Duck, side by side
 
 ## arcade/
 
@@ -344,8 +345,8 @@ still worth having: it is where most readers will actually check a race.
 - `app-preferences-panel` (banner): `help/preferences.md`; The preferences panel: its switches and the Save button
 - `tg-raid-card` (banner): `help/telegram-bot.md`; A live raid card, drawn by the product repository's `tg-posts.sh` (`raid-card`): the quoted post, author, link, duration, the three counts with green bars, the five buttons
 - `tg-link-reply` (banner): `help/telegram-bot.md`; The bot's private reply to /ytlink, drawn by the product repository's `tg-posts.sh` (`link-reply`): the one-time code, the video, the 30 minutes
-- `tg-race-announcement` (banner): `help/telegram-bot.md`; A New Race post putting up prize NFTs, drawn by the product repository's `tg-posts.sh` (`race-nft-created`): the share card, the prize with its NFTs and a line per place, Join on dApp
-- `tg-race-results` (banner): `help/telegram-bot.md`; The same race finished, drawn by the product repository's `tg-posts.sh` (`race-nft-finished`): the share card, each place's SOL and NFTs, Replay on Telegram and View on dApp
+- `tg-race-announcement` (banner): `help/telegram-bot.md`; A New Race post putting up prize NFTs, drawn by the product repository's `tg-posts.sh` (`race-nft-created`): the share card, the prize's rows, the SOL then each NFT by name and place, Join on dApp
+- `tg-race-results` (banner): `help/telegram-bot.md`; The same race finished, drawn by the product repository's `tg-posts.sh` (`race-nft-finished`): the share card, each place's SOL and its NFTs by name, a prize a line, Replay on Telegram and View on dApp
 - `tg-jackpot-draw`: `help/telegram-bot.md`; The Mini App's jackpot view off `/tg/?jackpot` while a jackpot runs: pot, countdown, rules, the pot's SOL, stopped above the standings (other players). Retake during a draw to show the wheel
 - `social-card-telegram.png`: `help/social-networks.md`; Card cover, 16:9, the Telegram group
 - `social-card-x.png`: `help/social-networks.md`; Card cover, 16:9, the X profile

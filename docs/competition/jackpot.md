@@ -45,13 +45,13 @@ While a jackpot is running, anyone can also send SOL or a supported token straig
 
 ### Prize NFTs
 
-Anyone can also add NFTs to the jackpot that is running: open the dropdown of what the pot holds and pick **Deposit NFTs**. It lists the NFTs in your wallet from the collections the platform accepts: Metaplex Core NFTs and standard Token Metadata NFTs. Programmable and compressed NFTs show in the list but cannot be added yet.
+Anyone can also add NFTs to the jackpot that is running: open the dropdown of what the pot holds and pick **Deposit NFT**. It lists the NFTs in your wallet from the collections the platform accepts: Metaplex Core NFTs and standard Token Metadata NFTs. Programmable and compressed NFTs show in the list but cannot be added yet.
 
 - **Only the current jackpot takes them**, from the start of its period until its draw is settled. A jackpot that is paused, settled, cancelled or withdrawn refuses them.
 - **Up to 8 NFTs** can be added to one jackpot, by everyone together. One deposit of up to 8 takes one wallet approval.
 - **A deposited NFT is never returned to you.** It is part of the jackpot from then on. Solana asks for a little SOL to hold each one, and that comes back to your wallet once the NFT is paid out.
 
-The Jackpot tab lists the jackpot's prize NFTs under **Prize NFTs**, updated as they come in. The winner receives every one of them, beside the SOL and the tokens. An NFT shown as **Missing** left the jackpot's keeping on its own, burned or moved as its collection's rules allow, so it can no longer be paid out.
+The Jackpot tab lists the jackpot's prize NFTs under **Prize NFT**, each with about what it is worth in dollars when dollar figures are on, updated as they come in. The winner receives every one of them, beside the SOL and the tokens. An NFT shown as **Missing** left the jackpot's keeping on its own, burned or moved as its collection's rules allow, so it can no longer be paid out.
 
 ## What the pot holds
 
