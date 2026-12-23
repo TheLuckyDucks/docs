@@ -37,9 +37,13 @@ The bot answers these only in groups the team has set it up in, and each group a
 
 ## Race announcements
 
-The bot posts a card when a race opens, and again for wins and prize claims, each linking to the race on the site. A race card carries the name, the entry fee and prize, the seats, the mode, who may join, the duration and join window, and the creator. Extras appear as their own rows when they apply: a sponsored badge, a minimum account age, a Track, AI commentary, a flexible start threshold, and whether boosts are allowed or disabled. A rematch says so instead, with its depth and the race the chain started from.
+The bot posts a card when a race opens, and again for wins and prize claims, each linking to the race on the site. A race card carries the name, the entry fee and prize, with any [prize NFTs](../races/advanced-options.md#prize-nfts) and, on a podium, a line for each place that has some, the seats, the mode, who may join, the duration and join window, and the creator. Extras appear as their own rows when they apply: a sponsored badge, a minimum account age, a Track, AI commentary, a flexible start threshold, and whether boosts are allowed or disabled. A rematch says so instead, with its depth and the race the chain started from.
 
-<figure><img src="../../.gitbook/assets/help/tg-race-announcement-banner.png" alt="A New Race post by the bot: the race's picture, then its name, entry fee, prize, seats, mode, who may join, duration, join window, Track, boosts and creator, with the Join on dApp and Marketplace buttons" width="375"><figcaption><p>Announcements carry the race link, so the group can join from the chat.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/help/tg-race-announcement-banner.png" alt="A New Race post by the bot: the race's picture, then its name, entry fee, a prize of SOL plus 3 NFTs with a line each for the NFTs of 1st and 2nd place, seats, mode, who may join, duration, join window, boosts and creator, with the Join on dApp button" width="375"><figcaption><p>Announcements carry the race link, so the group can join from the chat.</p></figcaption></figure>
+
+When a race finishes, its post names what each winner won, NFTs included. A sponsored race's says only that there are winners.
+
+<figure><img src="../../.gitbook/assets/help/tg-race-results-banner.png" alt="A Race finished post by the bot: the race's picture, then 1st, 2nd and 3rd place, each with the SOL they won, and 1st and 2nd with their place's NFTs, with the Replay on Telegram and View on dApp buttons" width="375"><figcaption><p>Each place's NFTs go to whoever finished there.</p></figcaption></figure>
 
 ### Why two groups show different races
 

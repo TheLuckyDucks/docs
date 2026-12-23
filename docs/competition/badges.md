@@ -7,7 +7,9 @@ description: Every badge you can earn, what it asks for, and why none of them ch
 
 Badges arrive on their own as you play and engage, showing on your profile and popping up in Telegram and on the site the moment you unlock one.
 
-Each badge has its own pixel-art medal: your profile and the notice on the site show it, and the Telegram post shows it beside your avatar. The metal of its rim tells how far up its ladder a badge sits, from silver on the first step, warming with each step, to a crimson crystal crowned with a diamond on the last. Hover over a badge on a profile, or tap it, to see its medal with its name, what it asks for and its group. The emoji in the tables below stands in for it wherever the picture cannot load.
+Each badge has its own pixel-art medal: your profile and the notice on the site show it, and the Telegram post shows it beside your avatar, or alone if you have none. The metal of its rim tells how far up its ladder a badge sits, from silver on the first step, warming with each step, to a crimson crystal crowned with a diamond on the last. Hover over a badge on a profile, or tap it, to see its medal with its name, what it asks for and its group. The emoji in the tables below stands in for it wherever the picture cannot load.
+
+<figure><img src="../../.gitbook/assets/competition/tg-achievement-unlocked-banner.png" alt="The bot's Achievement unlocked post: the badge's medal, then the player who earned it and the badge's name, and what it asks for" width="375"><figcaption><p>The post in Telegram, for a player with no avatar.</p></figcaption></figure>
 
 {% hint style="info" %}
 They are recognition, nothing more. No badge gives any race advantage.

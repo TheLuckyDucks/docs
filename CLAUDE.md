@@ -125,11 +125,14 @@ All four run through WSL, in the form above; when and in what order is
 - **`npm run capture`** takes real screenshots off the live site into
   `.gitbook/assets/`, overwriting only what `npm run assets` made
   (`.claude/docs/screenshots.md`, "How to capture").
-- **The bot's Telegram posts** are captured off the channel's public preview
-  (t.me/s) when the channel holds one, and otherwise drawn by
-  `scripts/tg-posts/tg-posts.html`: one entry per post, its text as the bot's
-  card builder writes it, in Telegram's own preview markup and stylesheet.
-  When the bot's wording changes, the entry changes and the shot is retaken.
+- **The bot's Telegram posts** are drawn by the product repository's
+  `.claude/tools/tg-posts.sh` (`tg-posts/tg-posts.html` there): one entry per
+  post, its text as the bot's card builder writes it, with made-up players, in
+  Telegram's own preview markup and stylesheet, and a race post over a share
+  card drawn offline from a made-up race. It writes
+  `.scratch/backend/tg-posts/tg-<id>.png` there, copied here as the asset's
+  `-banner.png`. When the bot's wording changes, the entry changes there and
+  the picture is taken again.
 - **`npm run badges`** rebuilds the badge medal rows on `competition/badges.md`
   from the medals the product repository serves, overwriting only what
   `npm run assets` made. Rerun it whenever the medals are redrawn.

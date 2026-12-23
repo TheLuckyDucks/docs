@@ -111,21 +111,6 @@ const MODAL = ".modal-sm, .modal-md, .modal-lg";
  * `hold` keeps a shot out of every run until `--only` names it.
  */
 /**
- * A page of this repository as the browser opens it. Chrome runs on Windows
- * while this script runs in WSL on the usual host, so the path goes through
- * `wslpath -m` there; anywhere else it is the path as it stands.
- */
-const localPage = (relative, hash = "") => {
-  const path = join(ROOT, relative);
-  const windows = spawnSync("wslpath", ["-m", path], { encoding: "utf8" });
-  const shown = windows.status === 0 ? windows.stdout.trim() : path;
-  return "file:///" + shown.replace(/^\/+/, "") + hash;
-};
-
-/** The drawn Telegram posts (`scripts/tg-posts/tg-posts.html`), by id. */
-const tgPost = (id) => localPage("scripts/tg-posts/tg-posts.html", "#" + id);
-
-/**
  * The team page's chat turned over to the arcade: a phone keeps the chat
  * behind its own sub-tab, and a panel already on its arcade face shows the
  * way back instead of the ARCADE control, so both clicks are optional.
@@ -1988,47 +1973,6 @@ const SHOTS = [
     settle: 2000,
   },
 
-  // ---------- the bot's posts, off the channel's public preview
-  //
-  // t.me/s/<channel> draws each post as Telegram does, on its chat ground, in
-  // the light theme. `before` puts the post wanted at the bottom of the page.
-  // Every bot post is a phone-width banner: Telegram is read on a phone.
-  {
-    stem: "tg-race-announcement",
-    folder: "help",
-    kind: "banner",
-    phoneWidth: true,
-    guestEntry: false,
-    url: "https://t.me/s/TheLuckyDucks?before=42795",
-    colorScheme: "light",
-    steps: [
-      // The channel's own bar is pinned over the top of whatever scrolls.
-      { css: ".tgme_header { display: none !important; }" },
-      {
-        scrollTo: '[data-post="TheLuckyDucks/42794"]',
-        block: "center",
-      },
-    ],
-    target: '.tgme_widget_message_wrap:has([data-post="TheLuckyDucks/42794"])',
-    pad: 16,
-    keepScroll: true,
-    settle: 2500,
-    note: "race #6418's real New Race post, on the channel's own ground",
-  },
-
-  // ---------- the bot's posts no channel shows, drawn by scripts/tg-posts
-  {
-    stem: "tg-arcade-card",
-    folder: "arcade",
-    kind: "banner",
-    phoneWidth: true,
-    url: tgPost("arcade-card"),
-    guestEntry: false,
-    target: ".tgme_widget_message_wrap",
-    pad: 16,
-    settle: 2500,
-  },
-
   // ---------- the Mini App's own views, the ones it draws outside Telegram
   {
     stem: "tg-lottery-picker",
@@ -2097,39 +2041,6 @@ const SHOTS = [
     clip: "viewport",
     settle: 6000,
     note: "the jackpot under way: the pot, the countdown, the rules",
-  },
-  {
-    stem: "tg-raid-card",
-    folder: "help",
-    kind: "banner",
-    phoneWidth: true,
-    url: tgPost("raid-card"),
-    guestEntry: false,
-    target: ".tgme_widget_message_wrap",
-    pad: 16,
-    settle: 2500,
-  },
-  {
-    stem: "tg-lottery-post",
-    folder: "competition",
-    kind: "banner",
-    phoneWidth: true,
-    url: tgPost("lottery-post"),
-    guestEntry: false,
-    target: ".tgme_widget_message_wrap",
-    pad: 16,
-    settle: 2500,
-  },
-  {
-    stem: "tg-lucky-fight-result",
-    folder: "arcade",
-    kind: "banner",
-    phoneWidth: true,
-    url: tgPost("lucky-fight-result"),
-    guestEntry: false,
-    target: ".tgme_widget_message_wrap",
-    pad: 16,
-    settle: 3500,
   },
 
   // ---------- the social covers, off the team's public profiles

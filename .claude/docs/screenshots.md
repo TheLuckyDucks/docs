@@ -258,11 +258,12 @@ Single files in the same folder, all artwork:
 - `app-rematch-chain-indicator` (banner): `competition/rematches.md`; A card with its Rematch #N badge
 - `app-badges-profile`: `competition/badges.md`; A profile badge grid, unlocked lit and locked dimmed
 - `app-badge-tooltip` (banner): `competition/badges.md`; A badge's tooltip on the wallet page: the medal at 64x64, then the name, what it asks for and the group
+- `tg-achievement-unlocked` (banner): `competition/badges.md`; An achievement post for a player with no avatar, drawn by the product repository's `tg-posts.sh` (`achievement-unlocked`): the medal alone, who earned which badge, what it asks for
 - `app-lottery-box` (banner): `competition/community-lottery.md`; The empty EuroMillions box: a blank line and 1 to 50 (supplied)
 - `app-lottery-pick` (banner): `competition/community-lottery.md`; The box after a pick: 2 in the first slot, and its reply (supplied)
 - `app-team-invite` (banner): `competition/teams.md`; The INVITE LINK box: link, copy button, invite message
 - `app-rematch-proposer-options` (banner): `competition/rematches.md`; The propose dialog: commentary, announcement, track, runner
-- `tg-lottery-post` (banner): `competition/community-lottery.md`; A lottery pick post, drawn by `scripts/tg-posts`: the ball taken and by whom, the line so far, Pick on Telegram and Pick on dApp
+- `tg-lottery-post` (banner): `competition/community-lottery.md`; A lottery pick post, drawn by the product repository's `tg-posts.sh` (`lottery-post`): the ball taken and by whom, the line so far, Pick on Telegram and Pick on dApp
 - `tg-lottery-picker`: `competition/community-lottery.md`; The Mini App's picker off `/tg/?lottery`, its launch data in the address and its round answered by the capture script (a Lotto line three numbers in): the line, the taken numbers marked below
   Single files in the same folder, all artwork: each `docs-badges-*` puts one
   ladder's medals side by side (an Arcade game's three, the losing streaks, the last places), drawn from
@@ -283,10 +284,10 @@ Single files in the same folder, all artwork:
 - `app-arcade-share` (banner): `arcade/README.md`; A result screen with the share disc on the score plate, open on X, Telegram and Copy link
 - `tg-lucky-shot-game`: `arcade/lucky-shot.md`; Lucky Shot mid-round: ducks over the reeds, the round clock, shots left, the hit tally
 - `tg-lucky-shot-board` (banner): `arcade/lucky-shot.md`; The start screen, linked, cropped above the board (other players): your best, XP today against the cap, PLAY
-- `tg-arcade-card` (banner): `arcade/README.md`; The bot's reply to /arcade, drawn by `scripts/tg-posts`: Lucky Fight on its own row, the other games two to a row, Visit The Lucky Ducks under them
+- `tg-arcade-card` (banner): `arcade/README.md`; The bot's reply to /arcade, drawn by the product repository's `tg-posts.sh` (`arcade-card`): Lucky Fight on its own row, the other games two to a row, Visit The Lucky Ducks under them
 - `app-lucky-fight-start` (banner): `arcade/lucky-fight.md`; The Lucky Fight start screen in the game window, cropped above the board (other players): wins, streak, XP today, SOLO MODE, OPEN A CHALLENGE
 - `tg-lucky-fight-game`: `arcade/lucky-fight.md`; A solo fight in its first round, off the dApp's game window (the Mini App runs the same game): both ducks, health bars, rounds won, the clock; the phone half held sideways
-- `tg-lucky-fight-result` (banner): `arcade/lucky-fight.md`; The bot's reply under a fight post, drawn by `scripts/tg-posts`: the winner's avatar, rounds, damage, points, Rematch and Replay
+- `tg-lucky-fight-result` (banner): `arcade/lucky-fight.md`; The bot's reply under a fight post, drawn by the product repository's `tg-posts.sh` (`lucky-fight-result`): who beat whom, rounds, damage, points, Rematch and Replay
 - `tg-lucky-squad-game`: `arcade/lucky-squad.md`; A solo run walked into its first checkpoint: the duck, two rifle crows ahead, the HUD; the phone half held sideways with the touch buttons
 - `app-lucky-squad-open` (banner): `arcade/lucky-squad.md`; Lucky Squad's OPEN A SQUAD screen in the game window: your own wallet first, three empty invite fields, OPEN and BACK
 - `tg-lucky-flaps-start` (banner): `arcade/lucky-flaps.md`; The start screen, linked, cropped above the board (other players): best, XP today, SOLO MODE, OPEN TO THE FLOCK
@@ -341,18 +342,21 @@ still worth having: it is where most readers will actually check a race.
 ## help/
 
 - `app-preferences-panel` (banner): `help/preferences.md`; The preferences panel: its switches and the Save button
-- `tg-raid-card` (banner): `help/telegram-bot.md`; A live raid card, drawn by `scripts/tg-posts`: the quoted post, author, link, duration, the three counts with green bars, the five buttons
-- `tg-link-reply` (banner): `help/telegram-bot.md`; The bot's private reply to /ytlink, drawn by `scripts/tg-posts`: the one-time code, the video, the 30 minutes
-- `tg-race-announcement` (banner): `help/telegram-bot.md`; A real New Race post off the channel's public preview (t.me/s), at a phone's width: picture, figures and buttons
+- `tg-raid-card` (banner): `help/telegram-bot.md`; A live raid card, drawn by the product repository's `tg-posts.sh` (`raid-card`): the quoted post, author, link, duration, the three counts with green bars, the five buttons
+- `tg-link-reply` (banner): `help/telegram-bot.md`; The bot's private reply to /ytlink, drawn by the product repository's `tg-posts.sh` (`link-reply`): the one-time code, the video, the 30 minutes
+- `tg-race-announcement` (banner): `help/telegram-bot.md`; A New Race post putting up prize NFTs, drawn by the product repository's `tg-posts.sh` (`race-nft-created`): the share card, the prize with its NFTs and a line per place, Join on dApp
+- `tg-race-results` (banner): `help/telegram-bot.md`; The same race finished, drawn by the product repository's `tg-posts.sh` (`race-nft-finished`): the share card, each place's SOL and NFTs, Replay on Telegram and View on dApp
 - `tg-jackpot-draw`: `help/telegram-bot.md`; The Mini App's jackpot view off `/tg/?jackpot` while a jackpot runs: pot, countdown, rules, the pot's SOL, stopped above the standings (other players). Retake during a draw to show the wheel
 - `social-card-telegram.png`: `help/social-networks.md`; Card cover, 16:9, the Telegram group
 - `social-card-x.png`: `help/social-networks.md`; Card cover, 16:9, the X profile
 - `social-card-youtube.png`: `help/social-networks.md`; Card cover, 16:9, the YouTube channel
 - `social-card-tiktok.png`: `help/social-networks.md`; Card cover, 16:9, the TikTok profile
 
-Every bot post (`tg-race-announcement`, `tg-raid-card`, `tg-arcade-card`,
-`tg-lottery-post`, `tg-lucky-fight-result`) is one banner at a phone's width
-(`phoneWidth` in the capture script), never a desktop and phone pair:
+Every bot post (`tg-race-announcement`, `tg-race-results`, `tg-raid-card`,
+`tg-achievement-unlocked`,
+`tg-link-reply`, `tg-arcade-card`, `tg-lottery-post`,
+`tg-lucky-fight-result`) is one banner at a phone's width (the drawing tool
+takes it at 390 pixels, doubled), never a desktop and phone pair:
 Telegram is read on a phone, and a post spread across a desktop column is
 drawn far larger than any chat shows it.
 
