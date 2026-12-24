@@ -95,9 +95,8 @@ figure's own alt text, and picks the size from the filename: 600x250 for `-banne
 space cover. It needs ffmpeg, so run it through WSL like the other commands.
 
 The same command reports any asset no page references any more, and
-`npm run assets -- --prune` deletes those. Never add or remove these files by
-hand: `npm run check` fails on a missing file and on an orphan, so the two
-commands are the whole procedure.
+`npm run assets -- --prune` deletes those. The two commands are the whole
+procedure (`.claude/rules/images.md`).
 
 ## How to capture
 

@@ -1,17 +1,41 @@
-# Verifying a claim against the code
+---
+name: check-claim
+description: "Checks a figure, a permission, a precondition or a cost on a page against the product repository: the live config with its units converted, rent, who may sign, what the program refuses, the premium rule and the off-chain surfaces. Use before writing or changing any fee, limit, percentage, timeout or claim about who may do what."
+---
 
-> The long form of `.claude/rules/accuracy.md`: which file answers which kind of
-> claim, the commands that produce the answer, and the specific ways this bundle
-> has been wrong before. Open it when a page states a figure, a permission, a
-> precondition or a cost.
+# Checking a claim against the code
 
-Reading the product repository is expected, not exceptional. It is checked out
-beside this one, at `../TheLuckyDucks` from this root, and its `Anchor/`,
-`Backend/` and `Frontend/packages/app/` are all fair evidence: a claim on a page should
-be traceable to one of them. Every command below starts from this
-repository's root.
+The policy is `.claude/rules/accuracy.md`: where each kind of claim comes
+from, and how to phrase a tunable. This skill holds the commands that produce
+the answer and the ways this bundle has been wrong before.
 
-## Start from the live config, always
+The product repository is checked out beside this one, at `../TheLuckyDucks`
+from this root, and its `Anchor/`, `Backend/` and `Frontend/packages/app/` are
+all fair evidence: a claim on a page should be traceable to one of them. Every
+command below starts from this repository's root. Its secrets files stay
+unread (`CLAUDE.md`, "Publishing, and what a session never does").
+
+## Before changing a figure
+
+1. Find the field in `platform-config-mainnet.json`, or the constant and its
+   `cfg` block in `state.rs` (the two sections below).
+2. Convert the units: lamports to SOL, basis points to percent, seconds to
+   minutes.
+3. Grep the pages for the old figure. It belongs on its home page and in the
+   worked examples that consume it; a hit anywhere else is a copy to turn into
+   a link (`.claude/rules/site-structure.md`).
+
+   ```bash
+   grep -rn "0.05 SOL" --include=*.md docs
+   ```
+
+4. Re-check any worked example that consumed it, because an example with stale
+   arithmetic looks verified.
+
+If the product repository is not checked out, say the figure could not be
+verified rather than carrying it over from the surrounding prose.
+
+## Start from the live config
 
 ```bash
 cd ../TheLuckyDucks/Anchor
@@ -28,7 +52,12 @@ for my $k (sort keys %n) { for my $v (@{$n{$k}}) {
 
 That prints every live tunable with its units converted, which is the table to
 check a page against. `state.rs` comes second, and only to learn the bound a
-tunable is capped at or to cover a value with no config field.
+tunable is capped at or to cover a value with no config field. Its
+`#[cfg(feature = "test-mode")]` twins are the trap `accuracy.md` describes:
+
+```bash
+grep -n -B1 'cfg(feature = "test-mode")' programs/lucky_ducks/src/state.rs
+```
 
 ## Rent, which is arithmetic
 
@@ -42,10 +71,10 @@ curl -s https://api.mainnet-beta.solana.com -H 'Content-Type: application/json' 
 ```
 
 The dApp's own copy of that math is
-`Frontend/packages/app/src/shared/utils/rent.ts`
-(`PLAYER_ACCOUNT_LEN`, `ATA_SIZE`), which takes the rate from `/config`. A race
-account is sized for a full lobby, so its rent depends on the seats. Set
-`RATE` to the result above divided by 128:
+`Frontend/packages/app/src/shared/utils/rent.ts` (`PLAYER_ACCOUNT_LEN`,
+`ATA_SIZE`), which takes the rate from `/config`. A race account is sized for a
+full lobby, so its rent depends on the seats. Set `RATE` to the result above
+divided by 128:
 
 ```bash
 cd ../TheLuckyDucks/Anchor
@@ -59,9 +88,9 @@ RATE=5080 perl -0777 -ne '
   }' programs/lucky_ducks/src/state.rs
 ```
 
-The player account is the same formula over `PlayerAccount::LEN`. Note the
-warning in `rent.ts`: accounts created under an earlier layout are shorter and
-are never reallocated, so an old account paid less than a new one does. Quote
+The player account is the same formula over `PlayerAccount::LEN`. Accounts
+created under an earlier layout are shorter and are never reallocated (the
+warning in `rent.ts`), so an old account paid less than a new one does. Quote
 what a new player pays.
 
 ## Permissions: who can send this transaction
@@ -81,8 +110,8 @@ and no participant restriction.
 
 ## Preconditions: what the program refuses
 
-For any page that describes an action, the validator for that instruction is the
-list of ways a player can be told no. `validate_rematch_proposal` in
+For any page that describes an action, the validator for that instruction is
+the list of ways a player can be told no. `validate_rematch_proposal` in
 `helpers.rs` is a good shape to read: sponsored races, non-1v1 races, an
 unfinished race, an already claimed prize, a non-participant, an existing
 proposal, a full chain and a closed window are each a refusal, and a page that
@@ -94,7 +123,8 @@ grep -n "fn validate_" -A 25 programs/lucky_ducks/src/helpers.rs
 
 ## The premium rule, which decides every Runner claim
 
-One expression in `Anchor/programs/lucky_ducks/src/instructions/race_create.rs` decides whether creating a race needs a Runner:
+One expression in `Anchor/programs/lucky_ducks/src/instructions/race_create.rs`
+decides whether creating a race needs a Runner:
 
 ```bash
 cd ../TheLuckyDucks/Anchor
@@ -125,7 +155,8 @@ line: claim on a page: where the truth lives.
   `Backend/packages/telegram/src/race/race-card.ts`
 - Which collections rent:
   `Backend/packages/api/src/controllers/nft-rental.controller.ts`
-- The lounge arcade: `Backend/packages/shared/src/constants/arcade.constants.ts`
+- The lounge arcade: `Backend/packages/shared/src/constants/arcade-*.constants.ts`
+  (boards, lobbies, runs), and each game's own `*.constants.ts` beside them
 - A screen, a button, a default: `Frontend/packages/app/src/`, mapped by
   `Frontend/docs/packages/APP.md`
 

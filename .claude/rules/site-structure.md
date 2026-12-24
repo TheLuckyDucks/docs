@@ -41,17 +41,12 @@ disagree come about.
 
 ## How do I add a page?
 
-1. Find the topic in the ownership list of `OVERVIEW.md`. If it is already
-   owned, the change is a section on that page, not a new file.
-2. If it is genuinely new, create the `.md` in the folder whose section a
-   reader would look in, with a filename that reads as the topic and `icon:`
-   and `description:` front matter (`pages.md`).
-3. Add its line to `SUMMARY.md` under the right heading. A page missing from
-   `SUMMARY.md` is unreachable through navigation, which is the most common
-   way a new page silently does nothing. `npm run check` fails on it.
-4. Add its line to the ownership list.
-5. Link to it from the page a reader is most likely to be on when the question
-   occurs to them. A page nothing links to is a page nothing reaches.
+A topic `OVERVIEW.md` already gives a page is a section on that page, not a new
+file, since a second page on one subject is the duplication above. A new page
+gets its line in `SUMMARY.md` (`npm run check` fails without it, because a page
+missing there is unreachable through navigation), its line in the ownership
+list, and a link from the page a reader is most likely on, since a page nothing
+links to is a page nothing reaches. The steps are the `add-or-move-page` skill.
 
 **Order in `SUMMARY.md` is the reading order.** The sections are sequenced so
 that a new player can read top to bottom. Put a page where someone would meet
@@ -65,25 +60,12 @@ plainly wrong for a reader: two pages on one subject, one page on two
 subjects, a page under the wrong section. Never for style. Prefer fixing a
 duplicate inside the pages that exist.
 
-A page that does move, merge or change its filename takes all of these in the
-same batch:
-
-1. **A redirect from the old path**, in `.gitbook.yaml`, so the old URL keeps
-   working. The key is the old path without `.md`, the value the new file, and
-   both are relative to the content root:
-
-   ```yaml
-   redirects:
-     races/old-name: races/new-name.md
-   ```
-
-   `root` and `structure` stay exactly as they are (`CLAUDE.md`).
-
-2. Its line in `SUMMARY.md`.
-3. Every inbound link, every `{% content-ref %}` and every asset reference.
-   Links are relative paths, so grep for the old filename and fix every hit.
-4. Its lines in `.claude/docs/OVERVIEW.md` and `.claude/docs/screenshots.md`.
-5. A line in the hand-over naming the old path, the new one and the redirect.
+A page that does move, merge or change its filename takes a redirect from the
+old path in `.gitbook.yaml` in the same batch, because a link from outside this
+repository breaks silently without one, along with its `SUMMARY.md` line,
+every inbound link and asset reference, its lines in the two reference files
+and a hand-over line. The steps and the redirect's syntax are the
+`add-or-move-page` skill.
 
 ## May I reword a heading?
 

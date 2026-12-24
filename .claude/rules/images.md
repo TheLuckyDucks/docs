@@ -102,13 +102,11 @@ art, `tg-` for Telegram, `docs-` for artwork made for these pages, then
 
 ## Creating, removing and replacing the files
 
-- **Never hand-manage the files in `.gitbook/assets/`. Run `npm run assets`.**
-  It builds a labelled placeholder for anything a page now references and lists
-  anything nothing references any more; `npm run assets -- --prune` deletes
-  those. Adding a figure and forgetting the asset ships a broken image on a
-  live public page, and deleting a figure and forgetting the file leaves art
-  nobody can find. `npm run check` fails until the command has been run, so the
-  asset lands before the page does.
+- **`npm run assets` creates the files in `.gitbook/assets/`** (a labelled
+  placeholder for each one a page references) and lists the ones nothing
+  references, which `npm run assets -- --prune` deletes. `npm run check` fails
+  on a missing file and on an orphan, since either ships a broken image or art
+  nobody can find, so the asset lands before the page does.
 - **Replace a capture through git, never through the web editor.** An upload in
   the editor lands flat in `.gitbook/assets/` and loses its folder, so the
   layout decays one file at a time.

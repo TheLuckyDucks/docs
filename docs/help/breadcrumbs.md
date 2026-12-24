@@ -46,7 +46,11 @@ Your rank in a group comes from what you have earned there.
 | 🏅 Golden Duck    | 15,000 |
 | 👑 Legendary Duck | 30,000 |
 
-Every rank from Duckling up is also a [badge](../competition/badges.md#breadcrumbs), earned in any one group. It goes to the wallet your Telegram account is [linked to](../trust/verification.md). Link it later and you receive every rank badge you have already reached the moment you link.
+Every rank from Duckling up is also a [badge](../competition/badges.md#breadcrumbs), earned in any one group. It goes to the wallet your Telegram account is [linked to](../trust/verification.md). Link it later and you receive every rank badge you have already reached the moment you link. Each is announced like any other badge: the notice on the site if you are online, and the bot's achievement post in groups that announce them.
+
+When you reach a new rank, the bot says so in the chat. For a rank with a badge, it adds where the badge went, or, with your Telegram account not yet verified, that verifying it in the dApp brings the badge.
+
+The bot names members by their Telegram @handle on every Breadcrumbs answer, `/top` included, which notifies them; a member with no handle is named by first name.
 
 ## Commands
 

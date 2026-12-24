@@ -15,9 +15,9 @@ works here, not a player.
 ## Where does a rule go?
 
 - **A rule goes under `.claude/rules/`, once.** Every `.md` there is loaded by
-  the tool, at launch or with a matching file (`CLAUDE.md`, "Which file answers
-  what"). Scope a rule with `paths:` when it concerns only some files, and
-  leave it unscoped only when every session needs it. One topic per rule file.
+  the tool, at launch or with a file its `paths:` match. Scope a rule with
+  `paths:` when it concerns only some files, and leave it unscoped only when
+  every session needs it. One topic per rule file.
 - **Rules and reference files sit under `.claude/`**, a dot-directory GitBook
   would skip even if the content root moved; `CLAUDE.md` sits at the root
   because that is where it is loaded from.
@@ -25,7 +25,13 @@ works here, not a player.
   a rule placed there is read only by whoever already knew to look. It holds
   the long form: inventories, maps, commands.
 - **A procedure for one task is a skill, not a rule**: a rule loads on every
-  matching edit, a skill only when invoked.
+  matching edit, a skill only when invoked. A skill is
+  `.claude/skills/<name>/SKILL.md`, its front matter a `name:` and a quoted
+  `description:` saying when to use it, which is how a session finds it. The
+  rule keeps the policy and its why, and names the skill.
+- **A rule a tool enforces keeps one sentence**: the rule, its why, and the
+  tool (`npm run check`, `scripts/check.sh`, a deny in
+  `.claude/settings.json`), since auto mode and other sessions still read it.
 - **Nothing exists in both.** A copy that drifts is worse than no copy, because
   it is indistinguishable from current guidance. When a rule and a reference
   file disagree, the rule wins and the reference file is stale.
@@ -33,9 +39,11 @@ works here, not a player.
   that loads it.
 - **`CLAUDE.md` holds only what a session cannot work out from the files**:
   publishing, the host, the commands, the conventions, the misleading places,
-  and a pointer to each rule. It stays under 200 lines and never describes the
-  layout or the file tree, which a session reads for itself. A new rule file
-  gets its line there. A note only for maintainers goes in a block HTML comment
+  and a pointer to each file nothing loads (`.claude/docs/`, the root
+  references). It stays under 200 lines, since every line costs context in
+  every session, and never describes the layout or the file tree, which a
+  session reads for itself. Rules and skills load on their own, so they get no
+  line there. A note only for maintainers goes in a block HTML comment
   (`<!-- ... -->`), which is stripped before loading; an `@path` import loads
   with its importer and saves nothing.
 

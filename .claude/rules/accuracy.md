@@ -20,8 +20,8 @@ paths in the list below are inside it.
 
 **Read the product, never another page.** A page reads as confident current
 documentation, so a claim carried from one page to the next looks corroborated
-while both are stale. `.claude/docs/verifying-claims.md` is the long form of
-this rule: the commands that produce each answer.
+while both are stale. The `check-claim` skill is the long form of this rule:
+the commands that produce each answer, and the steps before changing a figure.
 
 ## Claim to source
 
@@ -134,7 +134,7 @@ is ten percent and `creatorFeeShareRunnerBps: 4000` is forty.
 - **Backend surfaces drift with no program change.** The Telegram card, its
   metric labels and the command catalogue all moved while the contract stood
   still. Before editing `help/telegram-bot.md`, read the renderer and the
-  catalogue rather than the page. `.claude/docs/verifying-claims.md` names the files.
+  catalogue rather than the page. The `check-claim` skill names the files.
 - **When the frontend and the program disagree, the program wins, and a
   frontend comment is the weakest evidence in the repository.** The NFT
   Holders gate is premium in `is_premium_base`, so creating one always needs a
@@ -166,21 +166,9 @@ fact that a seed cannot be changed after it is committed.
 
 ## Before changing a figure
 
-1. Find the field in `platform-config-mainnet.json`, or the constant and its
-   `cfg` block in `state.rs`.
-2. Convert the units. Lamports to SOL, basis points to percent, seconds to
-   minutes.
-3. Grep the pages for the old figure. It belongs on its home page and in the
-   worked examples that consume it; a hit anywhere else is a copy to turn into
-   a link.
-
-   ```bash
-   grep -rn "0.05 SOL" --include=*.md docs
-   ```
-
-4. Re-check any worked example that consumed it. An example with stale
-   arithmetic is worse than no example, because it looks verified.
-
-If the product repository is not checked out, say the figure could not be
-verified rather than carrying it over from the surrounding prose. An unverified
-number that reads plausibly is exactly the defect this rule exists to stop.
+A figure is changed through the `check-claim` skill's steps: the field or
+constant found, the units converted, every copy of the old figure turned into
+a link, every worked example that consumed it re-checked. If the product
+repository is not checked out, say the figure could not be verified rather
+than carrying it over from the surrounding prose: an unverified number that
+reads plausibly is exactly the defect this rule exists to stop.

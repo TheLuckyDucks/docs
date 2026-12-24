@@ -1,0 +1,23 @@
+# Runs the fast gates on every pull request and every push to main, GitBook's
+# own commits included. It reads the tree and nothing else: no secret, no
+# publish step. Pushing to main is what publishes, through GitBook's sync.
+name: check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+          cache: npm
+      - run: bash scripts/check.sh

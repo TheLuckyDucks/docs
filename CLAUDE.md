@@ -1,7 +1,8 @@
 # CLAUDE.md
 
 The Lucky Ducks player documentation: the GitBook space for theluckyducks.com,
-backed by this repository. The rules are in `.claude/rules/`.
+backed by this repository. The rules are in `.claude/rules/`, the procedures in
+`.claude/skills/`.
 
 <!-- Holds only what a session cannot work out from the files: .claude/rules/instruction-files.md -->
 
@@ -11,9 +12,8 @@ backed by this repository. The rules are in `.claude/rules/`.
   developer**: someone who has connected a wallet once and wants to know what
   a button costs, why their refund was short, or whether a Runner NFT is
   required for the thing they are trying to do.
-- **Nothing verifies a claim on a page.** The only code is the tooling in
-  `scripts/` behind the commands below, and the checker verifies shape, never
-  a fact. Every fee, limit, percentage and timeout is a value in a deployed
+- **Nothing verifies a claim on a page.** The checker verifies shape, never a
+  fact. Every fee, limit, percentage and timeout is a value in a deployed
   Solana program or its on-chain config, decided in the product repository
   and never here. A wrong number on a money page is the highest-cost defect
   this repository can ship, because a player acts on it:
@@ -23,16 +23,15 @@ backed by this repository. The rules are in `.claude/rules/`.
 
 Pushing this repository publishes the site, and the sync is two-way: a commit
 pushed to this branch is pulled into the live space, and an edit in the GitBook
-web editor is committed here by GitBook itself (`GITBOOK-<n>: No subject`).
+web editor is committed here by GitBook itself (`GITBOOK-<n>: No subject`). So
+git is the owner's (`.claude/rules/git.md`).
 
-- **A session never commits and never pushes**: the owner reviews and runs
-  git (`.claude/rules/git.md`).
 - **The site describes mainnet only**: nothing about devnet, beta or test
   builds, and no "coming soon". A page for behaviour not on mainnet yet is
   written with the change and held until the deploy, since a player reading
   about a gate or screen mainnet lacks is misled as by a stale page. A
   hand-over names the pages that are held.
-- **Change the smallest span that fixes the problem**, never a whole page for
+- **Change the smallest span that fixes the problem**, not a whole page for
   one sentence: an unpushed local edit races anyone in the web editor, and a
   full-file rewrite turns a one-line fix into a conflict with every concurrent
   edit. So the owner pulls before a batch, and a finished batch is handed over
@@ -57,6 +56,11 @@ web editor is committed here by GitBook itself (`GITBOOK-<n>: No subject`).
   there is a candidate page before anyone lists it. `.gitbook/assets/` sits at
   the repository root because GitBook requires it there
   (`.claude/rules/images.md`).
+- **Secrets files stay unread**, here and in the product repository: no
+  `.env`, no key or credential file, since a value read lands in the
+  transcript and travels with it. The settings deny those reads; a read-only
+  call that needs a key goes through a script that loads the key itself, so
+  the value never reaches the transcript.
 
 ## This host
 
@@ -76,10 +80,14 @@ scan is written in perl so that it runs on the host.
   wsl -d Ubuntu -- bash -lc '. "$HOME/.nvm/nvm.sh"; cd /mnt/WORK/DeFi/TheLuckyDucksDocs && npm run check'
   ```
 
-- **Never write a Node version directory** (`~/.nvm/versions/node/vX.Y.Z/bin`),
-  here or in a script: the set of versions changes, and the day the pinned one
-  goes, the command dies with `node: command not found`, which reads as a
-  broken toolchain. Sourcing nvm uses whichever version its `default` names.
+  Sourcing nvm uses whichever version its `default` alias names. When that
+  version is gone, `npm: command not found` follows; `nvm use --silent node`
+  after the source takes the newest installed one, as `scripts/check.sh` does.
+
+- **A Node version directory (`~/.nvm/versions/node/vX.Y.Z/bin`) is never
+  written** in a command or a script: the set of versions changes, and the day
+  the pinned one goes, the command dies with `node: command not found`, which
+  reads as a broken toolchain. `scripts/check.sh` fails on one in the tooling.
 - **A WSL command with logic in it goes in a script file.** What is typed after
   `wsl -d Ubuntu --` is read by other shells before the one that runs it, and
   nothing they change raises an error. Each line: typed inline: what reaches
@@ -105,16 +113,18 @@ scan is written in perl so that it runs on the host.
 
 ## The commands
 
-All four run through WSL, in the form above; when and in what order is
+Each runs through WSL, in the form above; when and in what order is
 `.claude/rules/closing-a-batch.md`.
 
-- **`npm run check`** is the gate before a hand-over. It reads every page and
-  prints one line per finding under its file. Its last line is the verdict,
+- **`npm run check`** is the gate before a hand-over. It prints one line per
+  finding under its file, and its last line is the verdict,
   `no problems: <n> pages, <m> assets, all resolved` or
-  `<n> problem(s) across <m> pages`: read that line, never an exit code. It
-  covers front matter, balanced blocks, links and anchors, images and their
-  pairs, `docs/SUMMARY.md`, `.gitbook.yaml` and the shot list, and fails on an
-  em dash or an en dash in a page.
+  `<n> problem(s) across <m> pages`: read that line, since a `$?` typed
+  inline after `wsl` reads 0 even after a failure (below).
+- **`bash scripts/check.sh`** runs `npm run check` and the other fast gates
+  (CRLF, "Twitter" or "tweet" in a page, a pinned Node directory), installing
+  the dependencies on a fresh clone. CI and the remote Stop hook run it; its
+  header lists what it leaves out.
 - **`npm run format`** is prettier, on its defaults, over every `.md`,
   `package.json` and `scripts/*.mjs`; `npm run format:check` is the read-only
   half. A batch formats only the files it touched:
@@ -139,72 +149,51 @@ All four run through WSL, in the form above; when and in what order is
 
 ## Conventions that hold in every file
 
-Pages, rules, reference files and script comments alike.
-
 - **No em dashes, and no spaced hyphen standing in for one.** `a - b` joining
   two clauses is the same dash with different bytes. Repunctuate: a colon
   before an explanation, a full stop between two statements, commas around an
   aside. If none fits, the sentence is doing two jobs and wants splitting.
-  Wrong, then right:
+  `npm run check` fails on a dash in a page; the `close-batch` scan finds the
+  rest. Wrong, then right:
   - `"The pool is split three ways - 50, 30, 20"`; `"The pool is split three ways: 50, 30, 20."`
   - `"You can cancel, but it costs - see below"`; `"You can cancel, but it costs. See below."`
-  - `"Boosts stack (up to the cap - see Boosts)"`; `"Boosts stack, up to the cap. See Boosts."`
 
   A hyphen keeps its real jobs: compound modifiers (`on-chain`, `no-boost`,
   `opt-in`), ranges, list bullets, minus signs, and anything a player types or
   reads verbatim. The app's own copy keeps the same convention, and so does a
   reply to the owner.
 
-- **The network is "X", never "Twitter", and what is published there is a
-  "post", never a "tweet".** Not "X (Twitter)" either. The verb for resharing
-  is repost, which is also what the bot's raid card counts. An identifier
-  keeps the name it has.
-- **Every text file is LF**, in the working tree as in the index.
-  `.gitattributes` pins it (`* text=auto eol=lf`) over `core.autocrlf=true` on
-  this host, and `.vscode/settings.json` sets `files.eol` for new files; images
-  are binary and never touched. Verify with
-  `git ls-files --eol -co --exclude-standard | grep -E "w/(crlf|mixed)"`: it
-  must come back empty, and a file it names is converted (`\r\n` to `\n` only).
-- **Prettier owns the layout, and a table is never aligned by hand.** Write a
-  row as its cells with one space each side of a pipe and leave the widths to
-  the pass: hand alignment turns a one-cell change into a diff of the whole
-  table. Prettier touches presentation only, never words, and leaves `{% %}`
-  blocks and raw HTML alone, which makes it safe on a tree GitBook also writes.
+- **The network is "X", not "Twitter", and what is published there is a
+  "post", not a "tweet"**, nor "X (Twitter)": the platform's own name, which
+  `scripts/check.sh` holds in the pages. The verb for resharing is repost,
+  which is also what the bot's raid card counts. An identifier keeps the name
+  it has.
+- **Every text file is LF**, in the working tree as in the index, since
+  `core.autocrlf=true` on this host would otherwise check text out as CRLF.
+  `.gitattributes` pins it, `.vscode/settings.json` sets it for new files and
+  `scripts/check.sh` fails on a CR; a file it names is converted (`\r\n` to
+  `\n` only). Images are binary and never touched.
+- **Prettier owns the layout, and a table is never aligned by hand**: hand
+  alignment turns a one-cell change into a diff of the whole table. Prettier
+  touches presentation only, never words, and leaves `{% %}` blocks and raw
+  HTML alone, which makes it safe on a tree GitBook also writes.
 - **Page paths are written relative to `docs/` in every rule and reference
   file**, as a reader of the site sees them: `races/access-and-gating.md` is
   `docs/races/access-and-gating.md`. Links between pages are relative to each
   other, so the content root never appears in one.
 
-## Which file answers what
+## What nothing loads
 
-A rule in `.claude/rules/` loads at launch without `paths:`, else when a file
-matching them is read or edited. It is written once, in the file that owns it,
-and every other mention points there. Each line: rule: loads; answers.
-
-- `closing-a-batch.md`: at launch; when to scan, format and check, what to
-  hand over, and when an agent may be launched
-- `pages.md`: with a page; how a page is written: reader, voice, vocabulary,
-  length, front matter, blocks, links
-- `site-structure.md`: with a page or `.gitbook.yaml`; where a fact lives, and
-  adding, moving or renaming a page without breaking a URL
-- `images.md`: with a page or an asset; which image a sentence wants, its
-  markup, its name and how the files are managed
-- `accuracy.md`: with a page; where a figure or a mechanic comes from, and how
-  to phrase one an operator can change
-- `instruction-files.md`: with this file or one under `.claude/`; how rules
-  and reference files are written
-- `naming.md`: with a script, `package.json` or a file under `.claude/`; names
-  are English in the code and outside it (files, npm scripts, branches,
-  commit messages), the text a person reads keeps its language
-
-Nothing loads `.claude/docs/` or `IMPORTING.md`: open one when the task needs
-it. Each line: file: open it when.
+A rule in `.claude/rules/` loads at launch, or with a file its `paths:` match,
+and a skill in `.claude/skills/` is listed by its description, so neither is
+listed here. Nothing loads `.claude/docs/`, `IMPORTING.md` or `REVIEW.md`:
+open one when the task needs it. Each line: file: open it when.
 
 - `.claude/docs/OVERVIEW.md`: adding a page or a section, or unsure which page
   owns a subject or a fact.
 - `.claude/docs/screenshots.md`: adding, replacing or capturing an image.
   `npm run check` reads it at that path, so it does not move.
-- `.claude/docs/verifying-claims.md`: checking a figure, a permission, a
-  precondition or a cost against the product repository.
+- `.claude/docs/pending-token.md`: putting the token pages back on the site.
 - `IMPORTING.md`: connecting a space, answering a styling question, or needing
   the literal syntax of a block.
+- `REVIEW.md`: reviewing a change.

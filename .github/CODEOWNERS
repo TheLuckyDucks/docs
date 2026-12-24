@@ -1,0 +1,14 @@
+# The checks, the Claude setup and the files that decide what GitBook publishes.
+/.github/ @OWNER
+/.claude/ @OWNER
+/CLAUDE.md @OWNER
+/REVIEW.md @OWNER
+/scripts/check.sh @OWNER
+/scripts/check-pages.mjs @OWNER
+/package.json @OWNER
+/package-lock.json @OWNER
+/.gitattributes @OWNER
+/.gitbook.yaml @OWNER
+/docs/SUMMARY.md @OWNER
+# The money pages, where a wrong figure costs a player most.
+/docs/economy/ @OWNER
