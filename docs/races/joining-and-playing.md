@@ -20,6 +20,8 @@ The race list updates live, newest at the top. Each card carries the entry fee, 
 
 A custom track shows as the card's background. Bottom left is the race's creator: hover or tap their avatar for their name and wallet.
 
+Until a race fills, its prize box shows the pool it reaches with every seat taken, labelled **Prize Pool if Full**, and under it **Vault**, what has been paid in so far. Once every seat is taken, the label reads **Prize Pool**. Either way it is the pool before fees: the winners receive it less the [platform fee and the jackpot fee](../economy/fees-and-prizes.md).
+
 ## Joining
 
 Tap Join on a race card, or open the race and tap Join there. Either way the join dialog opens, with the race at the top, a Boost tab listing the Boost NFTs in your wallet and a Duck tab listing your cosmetics. Pick what you want to bring, sign, and your duck takes its slot.

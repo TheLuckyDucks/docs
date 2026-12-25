@@ -53,14 +53,14 @@ The rate is picked at creation from a tier schedule, against the **entry fee**, 
 
 | Entry fee (per player) | Platform fee |
 | ---------------------- | ------------ |
-| Up to 0.05 SOL         | 10%          |
-| Up to 0.1 SOL          | 7.5%         |
+| Up to 0.05 SOL         | 8%           |
+| Up to 0.1 SOL          | 7%           |
 | Up to 0.5 SOL          | 5%           |
 | Up to 1 SOL            | 3%           |
 | Above 1 SOL            | 2%           |
 
 {% hint style="info" %}
-Worked example: a race with a 0.1 SOL entry fee and 10 players. Entry fee falls in the second tier, so the fee is 7.5%. The pool at fill is 1 SOL. At claim the platform takes 1 × 7.5% = 0.075 SOL, and winners share the remaining 0.925 SOL.
+Worked example: a race with a 0.02 SOL entry fee and 3 players. The entry fee falls in the first tier, so the fee is 8%. The pool at fill is 0.06 SOL. At claim the platform takes 0.06 × 8% = 0.0048 SOL, and winners share the remaining 0.0552 SOL.
 
 For a sponsored race, the sponsor's deposit is what the tier is picked against (there is no per player entry fee). A 1 SOL sponsored prize sits in the 3% tier, so the platform takes 0.03 SOL at claim and winners share 0.97 SOL.
 
@@ -76,7 +76,7 @@ A race also pays a jackpot fee: a share of its pool that goes into [the jackpot]
 It is a second fee beside the platform fee, not a cut of it. Each is a share of the whole pool, and winners receive the pool less both. The platform sets the rate, never above 10%, and it can be zero. It is fixed when the race is created, so a later change never reprices a race you joined, and the race shows it before you sign.
 
 {% hint style="info" %}
-Worked example: a 1 SOL pool with a 7.5% platform fee and a 5% jackpot fee. The platform takes 1 × 7.5% = 0.075 SOL, the jackpot takes 1 × 5% = 0.05 SOL, and winners share the remaining 0.875 SOL.
+Worked example: the 0.06 SOL pool above, with its 8% platform fee and a 2% jackpot fee. The platform takes 0.06 × 8% = 0.0048 SOL, the jackpot takes 0.06 × 2% = 0.0012 SOL, and winners share the remaining 0.054 SOL, 90% of the pool.
 {% endhint %}
 
 **The creator can switch it off for their race**, with the [feeds the jackpot](../races/creating-a-race.md#feeding-the-jackpot) choice on the create form. A race that feeds the jackpot carries the jackpot mark wherever its features are shown. The share is taken when the prize is claimed, and only while a jackpot is running: one claimed while the jackpot is [on hold](../competition/jackpot.md#between-two-jackpots) pays none, and the winners keep it.

@@ -13,7 +13,7 @@ First place takes the whole prize pool, minus fees. Everyone else gets nothing.
 
 WTA is the canonical mode. Reach for it when you want the simplest payout, one winner and everyone else chasing that slot, or when the entry fee is large enough that splitting it three ways would leave podium places feeling thin.
 
-A 5 player race with a 0.1 SOL entry fee has a 0.5 SOL pool. At a 7.5% platform fee and with no jackpot fee, the winner receives about 0.46 SOL.
+A 5 player race with a 0.1 SOL entry fee has a 0.5 SOL pool. At a 7% platform fee and with no jackpot fee, the winner receives 0.465 SOL.
 {% endtab %}
 
 {% tab title="Podium Split" %}
@@ -29,7 +29,7 @@ The split is fixed when the race is created, and the race's details show what ea
 
 Reach for it when you want more players to leave with something, or when the entry fee is moderate enough that three smaller payouts still matter.
 
-A 10 player race with a 0.05 SOL entry fee has a 0.5 SOL pool. At a 10% platform fee, with no jackpot fee and a 50, 30 and 20 split, the three places receive 0.225, 0.135 and 0.09 SOL.
+A 10 player race with a 0.05 SOL entry fee has a 0.5 SOL pool. At an 8% platform fee, with no jackpot fee and a 50, 30 and 20 split, the three places receive 0.23, 0.138 and 0.092 SOL.
 {% endtab %}
 {% endtabs %}
 

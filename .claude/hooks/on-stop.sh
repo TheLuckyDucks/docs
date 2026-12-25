@@ -11,6 +11,8 @@
 # DOCS_CHECK_SCRIPT names another check, to test this hook with a stub.
 
 [ "${CLAUDE_CODE_REMOTE:-}" = "true" ] || { echo "on-stop: local session, check skipped"; exit 0; }
+# The hook's JSON payload arrives on stdin; the check must not read it.
+exec < /dev/null
 
 root="${CLAUDE_PROJECT_DIR:-$(cd "$(dirname "$0")/../.." && pwd)}"
 check="${DOCS_CHECK_SCRIPT:-$root/scripts/check.sh}"

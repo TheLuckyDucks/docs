@@ -2066,7 +2066,7 @@ const SHOTS = [
     stem: "social-card-x",
     folder: "help",
     kind: "single",
-    url: "https://x.com/TheDucksRun",
+    url: "https://x.com/DuckRaces",
     guestEntry: false,
     span: ['img[src*="profile_banners"]', "text=/Followers$/"],
     target: 'img[src*="profile_banners"]',
