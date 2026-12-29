@@ -67,8 +67,8 @@ which is the next section.
 ## Telling a placeholder from a capture
 
 `npm run assets` generates a placeholder for any image a page references and
-the repository lacks. Each one is a flat dark card carrying `BANNER PLACEHOLDER`, `DESKTOP PLACEHOLDER`, `PHONE
-PLACEHOLDER` or `ARTWORK PLACEHOLDER` in gold, the shot it stands in for, and
+the repository lacks. Each one is a flat dark card carrying `BANNER PLACEHOLDER`, `DESKTOP PLACEHOLDER`,
+`PHONE PLACEHOLDER` or `ARTWORK PLACEHOLDER` in gold, the shot it stands in for, and
 its own path in mono. They exist so that no page renders a broken image before the
 real capture lands, which is also why the checker has nothing to report: every
 figure resolves. A placeholder announces itself on the page, so one that is
@@ -101,8 +101,8 @@ procedure (`.claude/rules/images.md`).
 ## How to capture
 
 `npm run capture` takes some of these off the live site for you, driving a
-Chrome you started with `--remote-debugging-port=9222`. `npm run capture --
---list` says which. It only ever overwrites a file `npm run assets` has
+Chrome you started with `--remote-debugging-port=9222`.
+`npm run capture -- --list` says which. It only ever overwrites a file `npm run assets` has
 already made, so the two commands keep owning which files exist. On this host
 it needs `networkingMode=mirrored` in `.wslconfig`, because Chrome binds its
 debug port to loopback and WSL is otherwise a separate network.
